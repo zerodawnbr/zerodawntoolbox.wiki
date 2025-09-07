@@ -46,7 +46,7 @@ O arquivo de configuração fica na pasta do profile do servidor e define o cana
 
 ### Exemplo visual
 
-- **Screenshot do arquivo JSON de configuração**:  
+- **Screenshot do arquivo JSON gerado**:  
 ![Configuração JSON](https://github.com/zerodawnbr/zerodawntoolbox/raw/main/imgs/jsonconexaousuarios.png)
 
 
