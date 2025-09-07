@@ -1,4 +1,4 @@
-![Banner do Mod](https://user-images.githubusercontent.com/1234567/xxxxxxx.png)
+![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox.jpg)
 
 # DayZ Chat & Log para Discord
 
