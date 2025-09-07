@@ -1,0 +1,64 @@
+![Banner do Mod](https://user-images.githubusercontent.com/1234567/xxxxxxx.png)
+
+# DayZ Chat & Log para Discord
+
+Mantenha o olho no seu servidor mesmo quando não estiver no jogo.  
+Com este mod, todas as mensagens do chat e eventos importantes são enviados em tempo real para canais configuráveis do Discord.  
+
+---
+
+## Funcionalidades
+
+### Integração com Discord
+- Envio de mensagens do chat em tempo real para um canal específico  
+- Registro automático de entradas e saídas de jogadores:
+  - SteamID  
+  - Nome do jogador  
+  - Localização no mapa  
+  - Horário de entrada e saída  
+- Registro de bases criadas pelos jogadores  
+- Notificações de reinício do servidor  
+
+### Recursos In-Game
+- Bússola (`H`)  
+- Controle de som (`N`)  
+- Mensagem de peso (`I`)  
+- Exibição do período do dia + horário (`T`)  
+- Kit de boas-vindas aprimorado  
+- Spawn de NPCs  
+
+### Configuração
+- Arquivo JSON totalmente configurável  
+- Definição de canal, formatação das mensagens e dados coletados  
+
+---
+
+## Ideal para
+- Moderar chats  
+- Monitorar atividades suspeitas  
+- Ter histórico detalhado de jogadores  
+
+---
+
+## Status dos Recursos
+
+| Recurso                          | Status |
+|----------------------------------|--------|
+| Bússola (H)                      | ✅      |
+| Controle de Som (N)              | ✅      |
+| Chat no Discord                  | ✅      |
+| Registro de conexões no Discord  | ✅      |
+| Registro de bases no Discord     | ✅      |
+| Mensagem de reinício             | ✅      |
+| Spawnar NPC                      | ✅      |
+| Kit Boas-Vindas                  | ✅      |
+| Mensagem de peso (I)             | ✅      |
+| Exibição do período do dia (T)   | ✅      |
+
+---
+
+## Contato
+Quer usar no seu servidor?  
+Entre em contato pelo **Direct no Discord** ou abra um **ticket**.  
+
+[Visite nosso Discord](https://discord.gg/DNMhmKkZP3)
