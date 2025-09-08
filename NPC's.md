@@ -5,6 +5,8 @@ Por enquanto, todos os NPCs são **estáticos** — ou seja, não se movimentam 
 
 Esse recurso é útil, por exemplo, para **traders**, NPCs que vendem itens ou interagem de forma fixa com os jogadores.
 
+Ao iniciar pela primeira vez, será criado o arquivo **config.json** em **$profile:/ZeroDawnBRCoreTools/NPC/**
+
 ---
 
 ## 📌 Funcionalidades
