@@ -6,6 +6,7 @@ Este recurso permite que o servidor registre automaticamente quando os jogadores
 
 Isso garante monitoramento em tempo real e histórico detalhado de todas as conexões do servidor.
 
+
 ---
 
 ## 🔍 Informações registradas
@@ -20,6 +21,8 @@ Isso garante monitoramento em tempo real e histórico detalhado de todas as cone
 ## Arquivo de configuração (`config.json`)
 
 O arquivo de configuração fica na pasta do profile do servidor e define o canal do Discord, o token do bot e informações do mapa:
+
+Ao iniciar pela primeira vez, será criado o arquivo **config.json** na pasta **$profile:/ZeroDawnBRCoreTools/DiscordRegisterConnection/**
 
 ```json
 {
@@ -49,4 +52,26 @@ O arquivo de configuração fica na pasta do profile do servidor e define o cana
 - **Screenshot do arquivo JSON gerado**:  
 ![Configuração JSON](https://github.com/zerodawnbr/zerodawntoolbox/raw/main/imgs/jsonconexaousuarios.png)
 
+A cada conexão ou desconexão é registrado um arquivo fisico com o steamID do jogador no servidor e no discord (desde que o atributo enablediscord seja igual a 1)
 
+```json
+[
+    {
+        "BohemiaID": "uTSOyJPPea4tYly8LAXd92npXV2eDMWiRaokMHFN91s=",
+        "Player": "Joagador1",
+        "Action": "Connected",
+        "SteamID": "123456789868988100",
+        "Position": "11155.7, 180.096, 11406.1",
+        "CurrentDateTimeUTC": "11:40",
+        "CurrentDateUTC": "2025-08-24"
+    },
+    {
+        "BohemiaID": "uTSOyJPPea4tYly8LAXd92npXV2eDMWiRaokMHFN91s=",
+        "Player": "Joagador1",
+        "Action": "Disconnected",
+        "SteamID": "123456789868988100",
+        "CurrentDateUTC": "2025-08-24",
+        "CurrentDateTimeUTC": "11:41",
+        "Position": "11155.7, 180.096, 11406"
+    },
+```
