@@ -1,6 +1,6 @@
 ![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox.jpg)
 
-# DayZ Chat & Log para Discord
+# ZeroDawnBR Toolbox
 
 Mantenha o olho no seu servidor mesmo quando não estiver no jogo.  
 Com este mod, todas as mensagens do chat e eventos importantes são enviados em tempo real para canais configuráveis do Discord.  
