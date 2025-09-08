@@ -1,3 +1,5 @@
+![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/kitboasvindas.webp)
+
 # 🎁 Kit de Boas-Vindas
 
 O **Kit de Boas-Vindas** é um recurso que entrega itens iniciais para o jogador quando ele entra no servidor pela primeira vez.  
