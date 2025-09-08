@@ -1,0 +1,82 @@
+# ⏰ Mensagens de Reinício do Servidor
+
+Este recurso exibe **mensagens automáticas de aviso de reinício** do servidor em horários configurados.  
+Na **primeira execução** do servidor, é criado o arquivo `config.json` na pasta:
+
+$profile:/ZeroDawnBRCoreTools/ScheduleRestart/config.json
+
+
+---
+
+## 📄 Exemplo de configuração (`config.json`)
+
+```json
+{
+    "config": {
+        "adjustOffsetHour": 0,
+        "version": "1.0",
+        "info": "ZeroDawnBR Restart Manager - Controls server restart notifications.",
+        "enableMessage": 1
+    },
+    "restartTimes": [
+        [0, 0],
+        [4, 0],
+        [8, 0],
+        [12, 0],
+        [16, 0],
+        [23, 59]
+    ],
+    "warningIntervals": [
+        45,
+        20,
+        15,
+        5,
+        1
+    ]
+}
+```
+
+# 💬 Exemplo de mensagens de reinício
+
+Quando o servidor estiver programado para reiniciar, os jogadores verão avisos automáticos conforme os **warningIntervals** definidos.
+
+---
+
+### ⚠️ Avisos no jogo (exemplo)
+⚠️ [ZeroDawnBR] O servidor será reiniciado em 45 minutos.
+
+⚠️ [ZeroDawnBR] O servidor será reiniciado em 20 minutos.
+
+⚠️ [ZeroDawnBR] O servidor será reiniciado em 15 minutos.
+
+⚠️ [ZeroDawnBR] O servidor será reiniciado em 5 minutos.
+
+⚠️ [ZeroDawnBR] O servidor será reiniciado em 1 minuto.
+
+
+# ⚙️ Explicação dos campos – ScheduleRestart
+
+## Seção: `config`
+
+| Campo            | Descrição                                                                 | Valor Padrão |
+|------------------|---------------------------------------------------------------------------|--------------|
+| `adjustOffsetHour` | Ajusta o horário base do servidor (compensa diferença de fuso horário).   | `0`          |
+| `version`        | Versão do sistema de reinício.                                            | `"1.0"`      |
+| `info`           | Texto descritivo do gerenciador de reinício.                              | `"ZeroDawnBR Restart Manager - Controls server restart notifications."` |
+| `enableMessage`  | Ativa (1) ou desativa (0) os avisos de reinício para os jogadores.        | `1`          |
+
+---
+
+## Seção: `restartTimes`
+
+| Campo          | Descrição                                                                                 | Exemplo         |
+|----------------|-------------------------------------------------------------------------------------------|-----------------|
+| `[h, m]`       | Lista de horários em que o servidor será reiniciado automaticamente. Formato `[hora, minuto]`. | `[0, 0]` → 00:00 <br> `[4, 0]` → 04:00 <br> `[8, 0]` → 08:00 <br> `[12, 0]` → 12:00 <br> `[16, 0]` → 16:00 <br> `[23, 59]` → 23:59 |
+
+---
+
+## Seção: `warningIntervals`
+
+| Campo        | Descrição                                                                 | Exemplo |
+|--------------|---------------------------------------------------------------------------|---------|
+| `minutes[]`  | Lista de intervalos (em minutos) para exibir avisos antes do reinício.     | `[45, 20, 15, 5, 1]` → avisos em 45, 20, 15, 5 e 1 minuto antes do restart. |
