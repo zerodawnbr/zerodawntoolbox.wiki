@@ -40,6 +40,10 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo: $p
     "container": "WoodenCrate",
     "spawnInventory": 0,
     "message1": "Welcome, Here's your starter kit.",
+    "licensedTo": "Licensed To",
+    "serverIP": "servidor:porta",
+    "serverName": "Server Name",
+    "serverNo": "1",
     "randomItemPercentage": 100,
     "items": [
         {
