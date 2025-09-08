@@ -5,6 +5,7 @@
 O **Kit de Boas-Vindas** é um recurso que entrega itens iniciais para o jogador quando ele entra no servidor pela primeira vez.  
 Ele foi criado para facilitar o início da jornada e tornar a experiência mais divertida.
 
+Necessário ter o MOD @CF instalado
 ---
 
 ## 📂 Arquivo de configuração
