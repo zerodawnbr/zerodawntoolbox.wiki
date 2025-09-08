@@ -1,4 +1,4 @@
-# ⏰ Mensagens de Reinício do Servidor
+# Mensagens de Reinício do Servidor
 
 Este recurso exibe **mensagens automáticas de aviso de reinício** do servidor em horários configurados.  
 Na **primeira execução** do servidor, é criado o arquivo `config.json` na pasta:
@@ -8,7 +8,7 @@ $profile:/ZeroDawnBRCoreTools/ScheduleRestart/config.json
 
 ---
 
-## 📄 Exemplo de configuração (`config.json`)
+## Exemplo de configuração (`config.json`)
 
 ```json
 {
@@ -36,13 +36,13 @@ $profile:/ZeroDawnBRCoreTools/ScheduleRestart/config.json
 }
 ```
 
-# 💬 Exemplo de mensagens de reinício
+# Exemplo de mensagens de reinício
 
 Quando o servidor estiver programado para reiniciar, os jogadores verão avisos automáticos conforme os **warningIntervals** definidos.
 
 ---
 
-### ⚠️ Avisos no jogo (exemplo)
+### Avisos no jogo (exemplo)
 ⚠️ [ZeroDawnBR] O servidor será reiniciado em 45 minutos.
 
 ⚠️ [ZeroDawnBR] O servidor será reiniciado em 20 minutos.
@@ -54,7 +54,7 @@ Quando o servidor estiver programado para reiniciar, os jogadores verão avisos 
 ⚠️ [ZeroDawnBR] O servidor será reiniciado em 1 minuto.
 
 
-# ⚙️ Explicação dos campos – ScheduleRestart
+# Explicação dos campos – ScheduleRestart
 
 ## Seção: `config`
 
