@@ -1,3 +1,4 @@
+![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox3.jpg)
 # 🤖 NPC Estáticos
 
 O mod de **NPCs Estáticos** permite criar personagens não-jogadores (NPCs) dentro do servidor.  
