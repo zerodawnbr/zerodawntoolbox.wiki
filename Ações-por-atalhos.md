@@ -1,4 +1,4 @@
-![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/teclasatalho.webp)
+![Banner do Mod](![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox6.jpg))
 
 # ⌨️ Ações por Atalhos
 
