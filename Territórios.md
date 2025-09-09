@@ -1,3 +1,4 @@
+![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox5.jpg)
 # 🏠 Registro de Territórios de Usuários
 
 Este recurso permite registrar automaticamente a **criação de bases/territórios** no servidor.  
