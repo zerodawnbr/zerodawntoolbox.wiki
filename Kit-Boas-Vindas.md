@@ -1,4 +1,4 @@
-![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/kitboasvindas.webp)
+![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox2.jpg)
 
 # 🎁 Kit de Boas-Vindas
 
