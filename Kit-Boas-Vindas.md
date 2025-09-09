@@ -10,7 +10,7 @@ Necessário ter o MOD @CF instalado
 
 ## 📂 Arquivo de configuração
 
-Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo: $profile:/ZeroDawnBRCoreTools/WelcomeKit/Config.json
+Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo: _$profile:/ZeroDawnBRCoreTools/WelcomeKit/Config.json_
 
 
 ---
@@ -30,6 +30,9 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo: $p
 - **Sistema VIP**  
   Permite configurar kits exclusivos para jogadores VIP com base no **SteamID**.  
   Cada grupo (Gold, Silver, Bronze) pode ter itens diferentes.
+
+## 💡 Importante
+  Para alguns servidores, o uso da barra (\\) no atributo ***keywords*** para definir as palavras chaves não funciona, você pode usar outro caracter como **!** ou **-**, ou até mesmo deixar apenas a palavra. Mas cuidado com a palavra que usar para não atrapalhar as mensagens do chat.
 
 ---
 
