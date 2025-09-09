@@ -4,6 +4,9 @@
 
 O mod permite ao jogador realizar diversas ações rápidas usando **teclas de atalho**, melhorando a jogabilidade e a organização durante o jogo.  
 
+
+
+
 ---
 
 ## 🎯 Funcionalidades
@@ -20,3 +23,4 @@ O mod permite ao jogador realizar diversas ações rápidas usando **teclas de a
 ## 💡 Observações
 
 - As teclas podem ser usadas **a qualquer momento** durante a jogabilidade.  
+- Se alguma tecla estiver conflitando com outro MOD, basta apenas mudar a tecla manualmente.
