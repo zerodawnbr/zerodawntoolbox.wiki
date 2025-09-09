@@ -5,7 +5,11 @@
 Mantenha o olho no seu servidor mesmo quando não estiver no jogo.  
 Com este mod, todas as mensagens do chat e eventos importantes são enviados em tempo real para canais configuráveis do Discord.  
 
+
+
 **_Necessário o MOD @CF instalado_**
+
+
 ---
 
 ## Funcionalidades
