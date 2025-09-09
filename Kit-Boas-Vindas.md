@@ -153,7 +153,7 @@ Esse mod funciona como um **starter pack** automático:
 |-----------------------|-------------------------------------------------------------------------------------------|-------------------------|
 | `version`             | Versão do sistema de Welcome Kit.                                                         | `"1.0.1"`              |
 | `info`               | Texto informativo/descritivo do sistema.                                                   | `"This file defines which items the player will receive..."` |
-| `container`          | Define o contêiner usado para entregar os itens. Pode ser caixa, mochila etc.              | `"WoodenCrate"`         |
+| `container`          | Define o contêiner usado para entregar os itens. Pode ser caixa, barril, baú, etc.              | `"WoodenCrate"`         |
 | `spawnInventory`  | Define onde os itens serão spawnados: <br> `1` = no inventário do jogador <br> `0` = fora, em um container. | `0` |
 | `message1`           | Mensagem exibida ao jogador ao receber o kit.                                              | `"Welcome, Here's your starter kit."` |
 | `randomItemPercentage` | Chance percentual de um item aleatório ser incluído no kit.                              | `100` (sempre recebe todos) |
