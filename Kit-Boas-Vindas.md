@@ -253,3 +253,8 @@ Esse arquivo registra **quem já recebeu o kit** e os itens entregues, garantind
 ## 💡 Atenção
 Dependendo da quantidade de itens a serem entregues, é preciso incluir um container maior, caso contrario não será entregue ao jogador
 
+## 📂 Atualização
+09-09-2025
+- Tradução para 12 idiomas
+- Ajustes na configuração dos itens para usuários VIP's
+
