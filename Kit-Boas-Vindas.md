@@ -251,7 +251,8 @@ Esse arquivo registra **quem já recebeu o kit** e os itens entregues, garantind
 | `items[]`   | Lista de itens que foram entregues ao jogador.                            | `["Apple","Plum","SodaCan_Cola","Candycane_RedGreen","Rope"]` |
 
 ## 💡 Atenção
-Dependendo da quantidade de itens a serem entregues, é preciso incluir um container maior, caso contrario não será entregue ao jogador
+- Dependendo da quantidade de itens a serem entregues, é preciso incluir um container maior, caso contrario não será entregue ao jogador
+- Se incluir uma mochila no atributo **container** e definir **spawnInventory** como 1. A mochila será colocada nas costas do jogador (desde que não haja outra).
 
 ## 📂 Atualização
 09-09-2025
