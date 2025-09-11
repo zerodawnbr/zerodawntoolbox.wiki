@@ -40,6 +40,8 @@ $profile:/ZeroDawnBRCoreTools/ScheduleRestart/config.json
 
 Quando o servidor estiver programado para reiniciar, os jogadores verão avisos automáticos conforme os **warningIntervals** definidos.
 
+Porém, chegando em 1 minuto, o jogador será desconectado do servidor.
+
 ---
 
 ### Avisos no jogo (exemplo)
@@ -51,7 +53,7 @@ Quando o servidor estiver programado para reiniciar, os jogadores verão avisos 
 
 ⚠️ [ZeroDawnBR] O servidor será reiniciado em 5 minutos.
 
-⚠️ [ZeroDawnBR] O servidor será reiniciado em 1 minuto.
+⚠️ [ZeroDawnBR] O servidor será reiniciado em 1 minuto. Você será desconetado!
 
 
 # Explicação dos campos – ScheduleRestart
