@@ -26,7 +26,7 @@ Ao iniciar a primeira vez, será criado o arquivo **config.json** na pasta **$pr
 }
 ```
 
-##💡 Observações
+## 💡 Observações
 
 É recomendado definir apenas pastas e arquivos que o servidor não precise manter permanentemente.
 
