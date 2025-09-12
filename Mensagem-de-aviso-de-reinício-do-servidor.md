@@ -3,7 +3,7 @@
 Este recurso exibe **mensagens automáticas de aviso de reinício** do servidor em horários configurados.  
 Na **primeira execução** do servidor, é criado o arquivo `config.json` na pasta:
 
-$profile:/ZeroDawnBRCoreTools/ScheduleRestart/config.json
+**$profile:/ZeroDawnBRCoreTools/ScheduleRestart/config.json**
 
 
 ---
