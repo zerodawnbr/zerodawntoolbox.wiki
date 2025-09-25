@@ -10,7 +10,15 @@ Necessário ter o MOD @CF instalado
 
 ## 📂 Arquivo de configuração
 
-Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo: _$profile:/ZeroDawnBRCoreTools/WelcomeKit/Config.json_
+Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de configuração.
+
+**Se estiver com o mod ToolBox**
+
+`$profile:/ZeroDawnBRCoreTools/WelcomeKit/Config.json`
+
+**Se estiver apenas com o mod KitBoasVindas**
+
+`$profile:/ZeroDawnBRKit/Config.json`
 
 
 ---
@@ -52,31 +60,38 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo: _$
     "items": [
         {
             "classType": "Apple",
-            "quantity": 1
+            "quantity": 1,
+            "attachments": []
         },
         {
             "classType": "Plum",
-            "quantity": 1
+            "quantity": 1,
+            "attachments": []
         },
         {
             "classType": "Candycane_RedGreen",
-            "quantity": 1
+            "quantity": 1,
+            "attachments": []
         },
         {
             "classType": "Rope",
-            "quantity": 1
+            "quantity": 1,
+            "attachments": []
         },
         {
             "classType": "Shovel",
-            "quantity": 1
+            "quantity": 1,
+            "attachments": []
         },
         {
             "classType": "BBP_Blueprint",
-            "quantity": 1
+            "quantity": 1,
+            "attachments": []
         },
         {
             "classType": "TerritoryFlagKit",
-            "quantity": 1
+            "quantity": 1,
+            "attachments": []
         }
     ],
     "keywords": [
@@ -98,11 +113,22 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo: _$
             "items": [
                 {
                     "classType": "M4A1",
-                    "quantity": 1
+                    "quantity": 1,
+                    "attachments": [
+                        "Mag_STANAG_30Rnd",
+                        "GhillieAtt_Black",
+                        "M4_CarryHandleOptic",
+                        "UniversalLight",
+                        "M4_OEBttstck_Black",
+                        "M9A1_Bayonet",
+                        "M4_Suppressor",
+                        "Battery9V"
+                    ]
                 },
                 {
                     "classType": "Ammo_556x45",
-                    "quantity": 1
+                    "quantity": 1,
+                    "attachments": []
                 }
             ]
         },
@@ -114,11 +140,20 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo: _$
             "items": [
                 {
                     "classType": "SKS",
-                    "quantity": 1
+                    "quantity": 1,
+                    "attachments": [
+                         "GhillieAtt_Tan",
+                         "SKS_Bayonet",
+                         "ImprovisedSuppressor",
+                         "Mag_CLIP762x39_10Rnd",
+                         "PUScopeOptic",
+                         "Battery9V"
+            ]
                 },
                 {
                     "classType": "Ammo_762x39",
-                    "quantity": 1
+                    "quantity": 1,
+                    "attachments": []
                 }
             ]
         },
@@ -129,11 +164,13 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo: _$
             "items": [
                 {
                     "classType": "Shotgun",
-                    "quantity": 1
+                    "quantity": 1,
+                    "attachments": []
                 },
                 {
                     "classType": "Ammo_12gaPellets",
-                    "quantity": 1
+                    "quantity": 1,
+                    "attachments": []
                 }
             ]
         }
@@ -148,6 +185,8 @@ Esse mod funciona como um **starter pack** automático:
 - Entrega kits básicos para todos.  
 - Oferece vantagens extras para jogadores VIP.  
 - 100% configurável pelo `Config.json`.  
+
+![alt](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/kitboasvindasmochila.png)
 
 # 🎁 Explicação dos campos – WelcomeKit
 
@@ -172,6 +211,7 @@ Esse mod funciona como um **starter pack** automático:
 |--------------|---------------------------------------------------------|---------|
 | `classType`  | Nome do item conforme registrado no `types.xml`.        | `"Apple"` |
 | `quantity`   | Quantidade do item a ser entregue.                      | `1`       |
+| `attachments`| Permite anexar itens ao item principal.                 |          |
 
 ---
 
@@ -184,7 +224,7 @@ Cada nível (Gold, Silver, Bronze, etc.) pode ter **SteamIDs vinculados** e uma 
 |------------------|---------------------------------------------------------------------------|---------|
 | `Gold` / `Silver` / `Bronze` | Categoria de VIP (pode ser personalizada).                       | `"Gold"` |
 | `steamids[]`     | Lista de SteamIDs que pertencem ao grupo VIP.                             | `["76561198000000001","76561198000000002"]` |
-| `items[]`        | Itens extras que somente jogadores desse grupo receberão.                 | `[{"classType":"M4A1","quantity":1},{"classType":"Ammo_556x45","quantity":1}]` |
+| `items[]`        | Itens extras que somente jogadores desse grupo receberão.                 | `[{"classType":"M4A1","quantity":1,"attachments": []},{"classType":"Ammo_556x45","quantity":1,"attachments": []}]` |
 
 ---
 
@@ -194,6 +234,7 @@ Cada nível (Gold, Silver, Bronze, etc.) pode ter **SteamIDs vinculados** e uma 
 |--------------|--------------------------------------------------|---------|
 | `classType`  | Nome do item exclusivo do VIP.                   | `"M4A1"` |
 | `quantity`   | Quantidade do item VIP a ser entregue.           | `1`      |
+| `attachments`| Permite anexar itens ao item principal.          |          |
 
 ## 📜 Registro de Kits Entregues
 
@@ -208,38 +249,85 @@ Esse arquivo registra **quem já recebeu o kit** e os itens entregues, garantind
 
 ```json
 {
-    "12345678898500500": {
+    "76561198000000000": {
         "userName": "player1",
-        "steamID": "12345678898500500",
-        "date": "2025-8-24 16:21:40",
+        "steamID": "76561198868988100",
+        "date": "2025-9-24 22:24:56",
         "items": [
-            "Apple",
-            "Plum",
-            "SodaCan_Cola",
-            "Candycane_RedGreen",
-            "Rope",
-            "Shovel",
-            "Hacksaw",
-            "Whetstone",
-            "BBP_Blueprint",
-            "TerritoryFlagKit"
-        ]
-    },
-    "12345678381216472": {
-        "userName": "Player2",
-        "steamID": "12345678381216472",
-        "date": "2025-8-24 17:18:47",
-        "items": [
-            "Apple",
-            "Plum",
-            "SodaCan_Cola",
-            "Candycane_RedGreen",
-            "Rope",
-            "Shovel",
-            "Hacksaw",
-            "Whetstone",
-            "BBP_Blueprint",
-            "TerritoryFlagKit"
+            {
+                "classType": "AmmoBox_12gaSlug_10Rnd",
+                "quantity": 1,
+                "attachments": []
+            },
+            {
+                "classType": "Apple",
+                "quantity": 1,
+                "attachments": []
+            },
+            {
+                "classType": "Plum",
+                "quantity": 1,
+                "attachments": []
+            },
+            {
+                "classType": "SodaCan_Cola",
+                "quantity": 1,
+                "attachments": []
+            },
+            {
+                "classType": "Candycane_RedGreen",
+                "quantity": 1,
+                "attachments": []
+            },
+            {
+                "classType": "Rope",
+                "quantity": 1,
+                "attachments": []
+            },
+            {
+                "classType": "Shovel",
+                "quantity": 1,
+                "attachments": []
+            },
+            {
+                "classType": "Whetstone",
+                "quantity": 1,
+                "attachments": []
+            },
+            {
+                "classType": "SKS",
+                "quantity": 1,
+                "attachments": [
+                    "GhillieAtt_Tan",
+                    "SKS_Bayonet",
+                    "ImprovisedSuppressor",
+                    "Mag_CLIP762x39_10Rnd",
+                    "PUScopeOptic",
+                    "Battery9V"
+                ]
+            },
+            {
+                "classType": "M4A1",
+                "quantity": 1,
+                "attachments": [
+                    "Mag_STANAG_30Rnd",
+                    "GhillieAtt_Black",
+                    "M4_CarryHandleOptic",
+                    "UniversalLight",
+                    "M4_OEBttstck_Black",
+                    "M9A1_Bayonet",
+                    "M4_Suppressor",
+                    "Battery9V"
+                ]
+            },
+            {
+                "classType": "NVGHeadstrap",
+                "quantity": 1,
+                "attachments": [
+                    "NVGoggles",
+                    "Battery9V"
+                ]
+            }
         ]
     }
 }
@@ -249,7 +337,7 @@ Esse arquivo registra **quem já recebeu o kit** e os itens entregues, garantind
 
 | Campo       | Descrição                                                                 | Exemplo                          |
 |-------------|---------------------------------------------------------------------------|----------------------------------|
-| `steamID`   | Identificador único do jogador na Steam. Serve como chave do registro.    | `"12345678898500500"`            |
+| `steamID`   | Identificador único do jogador na Steam. Serve como chave do registro.    | `"76561198868988100"`            |
 | `userName`      | Nome do jogador no momento em que recebeu o kit.                          | `"player1"`                      |
 | `date`      | Data e hora em que o kit foi entregue ao jogador.                         | `"2025-8-24 16:21:40"`           |
 | `items[]`   | Lista de itens que foram entregues ao jogador.                            | `["Apple","Plum","SodaCan_Cola","Candycane_RedGreen","Rope"]` |
@@ -257,9 +345,12 @@ Esse arquivo registra **quem já recebeu o kit** e os itens entregues, garantind
 ## 💡 Atenção
 - Dependendo da quantidade de itens a serem entregues, é preciso incluir um container maior, caso contrario não será entregue ao jogador
 - Se incluir uma mochila no atributo **container** e definir **spawnInventory** como 1. A mochila será colocada nas costas do jogador (desde que não haja outra).
+- Quando usar mochilas, as armas irão automaticamente para o slot de armas quando houver, se incluir mais uma arma e não tiver slot, será guardado dentro da mochila caso tenha espaço.
 
 ## 📂 Atualização
 09-09-2025
 - Tradução para 12 idiomas
 - Ajustes na configuração dos itens para usuários VIP's
 
+24-09-2025
+- Ajuste de anexos para armas e equipamentos
