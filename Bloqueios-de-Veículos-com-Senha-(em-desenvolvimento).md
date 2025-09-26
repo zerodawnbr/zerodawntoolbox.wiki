@@ -43,23 +43,23 @@ A ideia é simples: o veículo só pode ser usado por quem conhece a senha, func
 
 ```json
 {
-  "version": "1.0.0",
-  "description": "Vehicle lock management system",
-  "LevelLog": 0,
-  "Tool": "Hammer",
-  "ToolDamage": 10.0,
-  "UnlockDuration": 5.0,
-  "UnlockChance": 0.5,
-  "Admins": [
-    "76561198868988100"
-  ]
+    "Version": "1.0.0",
+    "Description": "Vehicle lock management system",
+    "LevelLog": 0,
+    "Tool": "Pliers",
+    "ToolDamage": 10.0,
+    "UnlockDuration": 5.0,
+    "UnlockChance": 0.5,
+    "Admins": [
+        "SteamAdminID"
+    ]
 }
 ```
 
 | Campo            | Tipo            | Valor padrão | Descrição                                                                  |
 | ---------------- | --------------- | ------------ | -------------------------------------------------------------------------- |
 | `LevelLog`       | `int`           | `0`          | Verbosidade dos logs (`0` = nenhum, `1` = erros, `2` = info, `3` = debug). |
-| `Tool`           | `string`        | `"Hammer"`   | Classname da ferramenta usada para tentar quebrar o cadeado.               |
+| `Tool`           | `string`        | `"Pliers"`   | Classname da ferramenta usada para tentar quebrar o cadeado.               |
 | `ToolDamage`     | `float`         | `10.0`       | Dano aplicado à ferramenta a cada tentativa (durabilidade).                |
 | `UnlockDuration` | `float`         | `5.0`        | Tempo em segundos que leva a ação de tentativa de desbloqueio.             |
 | `UnlockChance`   | `float`         | `0.5`        | Probabilidade de **destruir** o cadeado na tentativa (0.5 = 50%).          |
@@ -67,16 +67,12 @@ A ideia é simples: o veículo só pode ser usado por quem conhece a senha, func
 
 ## Log de registros
 ```txt
-19:23:56 car:<name=(OLGA24 FS 4MT RWD) type=CivilianSedan_Wine id=3017901 pos=3812.255127 310.974426 8846.833008 status=[FREE]> initialized.
-19:23:56 car:<name=(M3S Covered) type=Truck_01_Covered id=3017932 pos=5339.309082 333.970581 8617.454102 status=[FREE]> initialized.
-19:23:56 car:<name=(M1025 FS 3MT 4WD) type=Offroad_02 id=3017946 pos=4482.698242 314.206665 8247.945313 status=[FREE]> initialized.
-19:32:14 Player{name:Nickname_Player steam:76561198868000000 pos:1459.656372 433.790894 15264.376953} entrou no carro car:<name=(GUNTER FS 5MT FWD) type=Hatchback_02 id=3032130 pos=1461.337036 433.815369 15264.134766 status=[FREE]>
-19:32:19 Player{name:Nickname_Player steam:76561198868000000 pos:1461.002686 434.365753 15264.135742} ligou o motor car:<name=(GUNTER FS 5MT FWD) type=Hatchback_02 id=3032130 pos=1461.336914 433.815369 15264.134766 status=[FREE]>
-19:32:47 Player{name:Nickname_Player steam:76561198868000000 pos:1420.167725 436.944183 15321.430664} saiu do carro car:<name=(GUNTER FS 5MT FWD) type=Hatchback_02 id=3032130 pos=1420.344116 436.394836 15321.716797 status=[FREE]>
-19:34:4 Player{name:Nickname_Player steam:76561198868000000 pos:1418.984985 436.505188 15320.329102} definir uma senha 123456 car:<name=(GUNTER FS 5MT FWD) type=Hatchback_02 id=3032130 pos=1420.347046 436.394806 15321.713867 status=[LINKED]>
-19:34:40 Player{name:Nickname_Player steam:76561198868000000 pos:1418.984985 436.505188 15320.329102} bloqueado remotamente car:<name=(GUNTER FS 5MT FWD) type=Hatchback_02 id=3032130 pos=1420.347046 436.394806 15321.713867 status=[LINKED]>
-19:35:58 Player{name:Nickname_Player steam:76561198868000000 pos:1419.958740 436.351227 15320.179688} desbloqueado manualmente car:<name=(GUNTER FS 5MT FWD) type=Hatchback_02 id=3032130 pos=1420.347046 436.394806 15321.713867 status=[LINKED]>
-19:36:0 Player{name:Nickname_Player steam:76561198868000000 pos:1419.958740 436.351227 15320.179688} bloqueado manualmente car:<name=(GUNTER FS 5MT FWD) type=Hatchback_02 id=3032130 pos=1420.347046 436.394806 15321.713867 status=[LINKED]>
+20:51:15 vehicle:<name=[OLGA24 FS 4MT RWD] classtype=CivilianSedan_Wine id=3018102 pos=3812.256836 310.974609 8846.846680 status=[RELEASED]> initialized.
+20:51:15 vehicle:<name=[M3S Covered] classtype=Truck_01_Covered id=3018133 pos=5339.302734 333.970551 8617.452148 status=[RELEASED]> initialized.
+20:51:15 vehicle:<name=[M1025 FS 3MT 4WD] classtype=Offroad_02 id=3018147 pos=4482.700195 314.206757 8247.945313 status=[RELEASED]> initialized.
+20:51:15 vehicle:<name=[GUNTER FS 5MT FWD] classtype=Hatchback_02 id=3018164 pos=1438.123291 436.937439 15294.560547 status=[RESERVED]> initialized.
+20:53:43 Player{name:nickname_player steam:76561198860000000 pos:1437.432007 436.253418 15296.207031} manually unlocked vehicle:<name=[GUNTER FS 5MT FWD] classtype=Hatchback_02 id=3018164 pos=1438.214111 436.297058 15294.594727 status=[RESERVED]>
+20:53:51 Player{name:nickname_player steam:76561198860000000 pos:1438.096802 436.253418 15295.734375} manually locked vehicle:<name=[GUNTER FS 5MT FWD] classtype=Hatchback_02 id=3018164 pos=1438.214111 436.297058 15294.594727 status=[RESERVED]>
 ```
 ---
 
