@@ -59,6 +59,8 @@ Com este mod, todas as mensagens do chat e eventos importantes são enviados em 
 | Kit Boas-Vindas                  | ✅      |
 | Mensagem de peso (I)             | ✅      |
 | Exibição do período do dia (T)   | ✅      |
+| Bloqueio de veículos com senha   |EM DESENV.  |
+
 
 ---
 
