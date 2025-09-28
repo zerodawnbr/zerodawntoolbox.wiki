@@ -2,6 +2,9 @@
 # 🏠 Registro de Territórios de Usuários
 
 Este recurso permite registrar automaticamente a **criação de bases/territórios** no servidor.  
+
+Este mod cria a bandeira automaticamente.
+
 Sempre que um jogador cria uma base, as informações são:
 
 - Gravadas em **arquivo JSON** no servidor  
@@ -108,5 +111,6 @@ Este arquivo de configuração é responsável em registrar os dados do discord 
 | **flags**       | Lista de bandeiras que podem ser usadas pelos jogadores ao criar territórios | `[ "Flag_APA", "Flag_Altis", ... ]` |
 
 ## 💡 Importante
+- Este mod cria a bandeira automaticamente
 - Ainda não é compatível com o mod @DayZ-Expansion-Bundle quando usa Territory
 - Compatível com o mod @Territory Plus
