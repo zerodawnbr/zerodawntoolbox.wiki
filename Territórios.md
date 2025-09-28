@@ -106,3 +106,7 @@ Este arquivo de configuração é responsável em registrar os dados do discord 
 | **ServerName**  | Nome do servidor exibido nas mensagens enviadas                           | `"Registro de Base"` |
 | **enablediscord** | Ativa ou desativa o envio de registros para o Discord (`1` = sim, `0` = não) | `1` |
 | **flags**       | Lista de bandeiras que podem ser usadas pelos jogadores ao criar territórios | `[ "Flag_APA", "Flag_Altis", ... ]` |
+
+## 💡 Importante
+- Ainda não é compatível com o mod @DayZ-Expansion-Bundle quando usa Territory
+- Compatível com o mod @Territory Plus
