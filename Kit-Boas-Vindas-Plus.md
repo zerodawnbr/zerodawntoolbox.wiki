@@ -2,11 +2,13 @@
 
 # 🎁 Kit de Boas-Vindas Plus
 
-O **Kit de Boas-Vindas Plus** é uma nova versão do kit atual, ele não é usado em conjunto com o outro kit de boas vindas. Este kit também possui recurso que entrega itens iniciais para o jogador quando ele entra no servidor pela primeira vez.  
+O **Kit de Boas-Vindas Plus** é uma versão aprimorada do kit já existente. Ele não funciona em conjunto com o kit padrão, mas sim como uma alternativa com recursos adicionais.
 
-Ele foi criado para facilitar o início da jornada e tornar a experiência mais divertida. Esta versão permite enviar kits para todos os jogadores ou você pode definir quais jogadores receberão um determinado kit.
+Assim como o kit original, ele concede itens iniciais ao jogador na sua primeira entrada no servidor, ajudando a tornar o começo da jornada mais fácil e divertido. A diferença é que esta versão traz novas funcionalidades: você pode enviar kits para todos os jogadores de uma vez ou definir grupos específicos que receberão determinados kits.
 
-Necessário ter o MOD @CF instalado
+Para utilizá-lo é necessário ter o **MOD @CF** instalado.
+
+O **[Kit de Boas-Vindas](https://github.com/zerodawnbr/zerodawntoolbox/wiki/Kit-Boas-Vindas)** e o **Kit de Boas-Vindas Plus** possuem objetivos semelhantes, mas cada um tem características próprias.
 
 ---
 
@@ -39,7 +41,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 - **Criação de vários kits**  
   Permite criar vários kits que poderão ser entregues aos jogadores. Porém apenas 1 kit será entregue, evitando o jogador receber o mesmo kit várias vezes.
 
-- **Kit específicos**
+- **Kit específicos**  
   Usando o steamID do jogador, você pode definir kits especificos para eles.
 
 ## 💡 Importante
@@ -53,12 +55,12 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
     "versao": "1.0.0",
     "info": "The Welcome Kit is a feature that delivers starter items to the player when they first join the server.",
     "spawnInventory": 0,
-    "message1": "Receba o seu kit",
-    "message2": "O kit foi entregue",
-    "message3": "Você já recebeu o seu pacote.",
+    "message1": "Entrega de kit.",
+    "message2": "O seu kit foi entregue.",
+    "message3": "Você já recebeu o seu kit!",
     "NotificationInChat": 1,
     "kits": {
-        "\\kitexemplo": {
+        "\\kitexemplo1": {
             "container": "WoodenCrate",
             "items": [
                 {
@@ -73,6 +75,20 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                     "00000000000000000000",
                     "00000000000000000001"
             ]
+        },
+        {
+        "\\kitexemplo2": {
+            "container": "SeaChest",
+            "items": [
+                {
+                    "classType": "Plum",
+                    "quantityMax": 2,
+                    "health": 1.0,
+                    "chance": 0.5,
+                    "attachments": []
+                }
+            ],
+            "steamID": []
         }
     }
 }
@@ -183,6 +199,13 @@ Esse arquivo registra **quem já recebeu o kit** e os kits que foram entregues, 
 - Dependendo da quantidade de itens a serem entregues, é preciso incluir um container maior, caso contrario não será entregue ao jogador
 - Se incluir uma mochila no atributo **container** e definir **spawnInventory** como 1. A mochila será colocada nas costas do jogador (desde que não haja outra).
 - Quando usar mochilas, as armas irão automaticamente para o slot de armas quando houver, se incluir mais uma arma e não tiver slot, será guardado dentro da mochila caso tenha espaço.
+
+## 📜 Registros de logs
+
+![alt](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/scriptdayzkitboasvindas.png)
+
+## 💡 Personalização
+- Caso preciso, personalizamos o MOD conforme a sua necessidade.
 
 ## 📂 Atualização
 
