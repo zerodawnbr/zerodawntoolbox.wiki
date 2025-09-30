@@ -257,7 +257,7 @@ Esse arquivo registra **quem já recebeu o kit** e os itens entregues, garantind
 {
     "76561198000000000": {
         "userName": "player1",
-        "steamID": "76561198868988100",
+        "steamID": "76561198000000000",
         "date": "2025-9-24 22:24:56",
         "items": [
             {
@@ -343,7 +343,7 @@ Esse arquivo registra **quem já recebeu o kit** e os itens entregues, garantind
 
 | Campo       | Descrição                                                                 | Exemplo                          |
 |-------------|---------------------------------------------------------------------------|----------------------------------|
-| `steamID`   | Identificador único do jogador na Steam. Serve como chave do registro.    | `"76561198868988100"`            |
+| `steamID`   | Identificador único do jogador na Steam. Serve como chave do registro.    | `"76561198000000000"`            |
 | `userName`      | Nome do jogador no momento em que recebeu o kit.                          | `"player1"`                      |
 | `date`      | Data e hora em que o kit foi entregue ao jogador.                         | `"2025-8-24 16:21:40"`           |
 | `items[]`   | Lista de itens que foram entregues ao jogador.                            | `["Apple","Plum","SodaCan_Cola","Candycane_RedGreen","Rope"]` |
