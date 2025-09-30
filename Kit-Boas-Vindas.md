@@ -2,10 +2,16 @@
 
 # 🎁 Kit de Boas-Vindas
 
-O **Kit de Boas-Vindas** é um recurso que entrega itens iniciais para o jogador quando ele entra no servidor pela primeira vez.  
-Ele foi criado para facilitar o início da jornada e tornar a experiência mais divertida.
+O **Kit de Boas-Vindas** é a versão original do sistema de kits iniciais. Ele foi criado para dar suporte ao jogador logo na sua primeira entrada no servidor, garantindo itens básicos que facilitam o começo da experiência.
 
-Necessário ter o MOD @CF instalado
+Este kit funciona de forma simples e direta: cada novo jogador recebe automaticamente seu conjunto inicial de itens ao entrar pela primeira vez. É ideal para quem busca uma configuração rápida, prática e sem muitas opções adicionais.
+
+Para utilizá-lo é necessário ter o MOD @CF instalado.
+
+Se você procura mais funcionalidades, como definir quais jogadores podem receber determinados kits ou enviar kits para todos de uma só vez, existe também o Kit de Boas-Vindas Plus, que amplia os recursos do sistema. Confira os detalhes em:
+
+🎁[Kit de Boas-Vindas Plus](https://github.com/zerodawnbr/zerodawntoolbox/wiki/Kit-Boas-Vindas-Plus)
+
 ---
 
 ## 📂 Arquivo de configuração
