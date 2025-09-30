@@ -1,3 +1,5 @@
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
+
 ![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox7.jpg)
 
 # 🔐 Bloqueie seus veículos com senha
@@ -105,3 +107,4 @@ A ideia é simples: o veículo só pode ser usado por quem conhece a senha, func
 
 - ✅ RedFalcon Flight System Heliz (compatível)
 
+<br><br><p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
