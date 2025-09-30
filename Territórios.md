@@ -3,7 +3,7 @@
 
 Este recurso permite registrar automaticamente a **criação de bases/territórios** no servidor.  
 
-Este mod cria a bandeira automaticamente.
+**`Este mod cria a bandeira automaticamente.`**
 
 Sempre que um jogador cria uma base, as informações são:
 
@@ -47,7 +47,7 @@ Exemplo de entrada em JSON gerada ao criar um território:
 
 ## 🔍 Ao executar pela primeira vez, será criado uma pasta no profile do servidor 
 
-Pasta: $profile:/ZeroDawnBRCoreTools/Territory/config.json
+Pasta: `$profile:/ZeroDawnBRCoreTools/Territory/config.json`
 
 Este arquivo de configuração é responsável em registrar os dados do discord e das bandeiras que poderão ser escolhidas aleatoriamente quando criar um território.
 
