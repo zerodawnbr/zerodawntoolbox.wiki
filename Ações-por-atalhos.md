@@ -1,4 +1,6 @@
-![Banner do Mod](![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox6.jpg))
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
+
+![alt](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox6.jpg)
 
 # ⌨️ Ações por Atalhos
 
@@ -24,3 +26,5 @@ O mod permite ao jogador realizar diversas ações rápidas usando **teclas de a
 
 - As teclas podem ser usadas **a qualquer momento** durante a jogabilidade.  
 - Se alguma tecla estiver conflitando com outro MOD, basta apenas mudar a tecla manualmente.
+
+<br><br><p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
