@@ -54,7 +54,7 @@ Com este mod, todas as mensagens do chat e eventos importantes são enviados em 
 | Controle de Som (N)              | ✅      |
 | Chat no Discord                  | ✅      |
 | Registro de conexões no Discord  | ✅      |
-| Registro de bases no Discord     | ✅      |
+| Registro de bases no Discord (cria bandeira automaticamente)     | ✅      |
 | Mensagem de reinício             | ✅      |
 | Spawnar NPC                      | ✅      |
 | Kit Boas-Vindas                  | ✅      |
@@ -63,6 +63,7 @@ Com este mod, todas as mensagens do chat e eventos importantes são enviados em 
 | Bloqueio de veículos com senha   | ✅      |
 
 
+## Os MODs podem ser distribuidos separadamente
 ---
 
 ## Contato
