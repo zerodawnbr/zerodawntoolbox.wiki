@@ -14,6 +14,12 @@ Se você procura mais funcionalidades, como definir quais jogadores podem recebe
 
 ---
 
+## 🎞️ Demonstração
+
+[![ID do vídeo](https://img.youtube.com/vi/XCQEoVZ4XcE/0.jpg)](https://youtu.be/XCQEoVZ4XcE)
+
+---
+
 ## 📂 Arquivo de configuração
 
 Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de configuração.
