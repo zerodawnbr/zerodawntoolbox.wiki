@@ -10,6 +10,11 @@ Para utilizá-lo é necessário ter o **MOD @CF** instalado.
 
 O **[Kit de Boas-Vindas](https://github.com/zerodawnbr/zerodawntoolbox/wiki/Kit-Boas-Vindas)** e o **Kit de Boas-Vindas Plus** possuem objetivos semelhantes, mas cada um tem características próprias.
 
+---
+
+## 🎞️ Demonstração
+
+[![07kWxbOZLuo](https://img.youtube.com/vi/07kWxbOZLuo/0.jpg)](https://youtu.be/07kWxbOZLuo)
 
 ---
 
