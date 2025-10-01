@@ -24,8 +24,8 @@ Exemplo de entrada em JSON gerada ao criar um território:
         {
             "dateUTC": "2025-08-31 18:53:32",
             "playerName": "Jogador",
-            "steamId": "https://steamcommunity.com/profiles/12345678868988100",
-            "bohemiaId": "uTSOyJPPea4tYly8LAXd92npXV2eDMWiRaokMHFN91s=",
+            "steamId": "https://steamcommunity.com/profiles/1234567880000000",
+            "bohemiaId": "uTSOyJPPea4tYly8LAXd92npXV2eDMWi",
             "position": "2002.76, 235.808, 7238.81",
             "maplocation": "https://dayz.xam.nu/livonia#2002.76;7238.81;7"
         }
