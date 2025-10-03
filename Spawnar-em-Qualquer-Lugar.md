@@ -1,0 +1,139 @@
+# Spawnar em Qualquer Lugar
+
+[![DayZ](https://img.shields.io/badge/Game-DayZ-red)](https://www.dayz.com/)
+
+
+ZeroDawnBR Map Spawn é um mod para **DayZ** que permite aos jogadores escolher pontos de spawn diretamente no mapa interativo. Ele gera automaticamente locais de spawn para mapas conhecidos (Chernarus, Livonia e Namalsk) e cria a estrutura para outros mapas, permitindo configuração manual.
+
+> ⚠️ Requer o mod **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036)** para funcionar corretamente.
+
+---
+
+## Funcionalidades
+
+- Seleção de spawn via **mapa interativo**.
+- Bloqueio opcional de spawn próximo a corpos de jogadores mortos.
+- Geração automática de pontos de spawn para mapas:  
+  - Chernarus  
+  - Livonia (Enoch)  
+  - Namalsk  
+- Estrutura de JSON pronta para adicionar pontos de spawn em outros mapas.
+- Configuração totalmente personalizável via JSON.
+
+# Idiomas Disponíveis
+
+O mod suporta os seguintes idiomas:
+
+- English
+- Czech
+- German
+- Russian
+- Polish
+- Hungarian
+- Italian
+- Spanish
+- French
+- Chinese
+- Japanese
+- Portuguese
+- Chinese (Simplified)
+
+
+---
+
+## Visualização do Menu de Spawn
+
+![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/20251002210909_1.jpg)
+
+> O jogador pode clicar em qualquer ponto de spawn no mapa para selecioná-lo.
+
+---
+
+## Arquivos JSON
+
+O mod cria e utiliza dois arquivos:
+
+```txt
+$profile:ZeroDawnBRCoreTools/MapSpawn/
+├── Config.json # Configurações do sistema de spawn
+└── Locations.json # Localizações de spawn do mapa
+```
+
+### Configuração (`Config.json`)
+
+Exemplo:
+
+```json
+{
+    "version": "1.0",
+    "infor": "Configuration file to determine program startup parameters.",
+    "EnableSpawnBlockOnBodies": 0,
+    "SpawnBlockRadiusMeters": 50,
+    "SpawnBlockDurationMinutes": 20,
+    "EnableMapSpawn": 1
+}
+```
+| Campo | Tipo | Valores | Descrição |
+|-------|------|---------|-----------|
+| version | string | "1.0" | Versão do arquivo de configuração. |
+| infor | string | Texto | Informação descritiva sobre o arquivo. |
+| EnableSpawnBlockOnBodies | int | 0 ou 1 | Habilita bloqueio de spawn próximo a corpos de jogadores (0 = desligado, 1 = ligado). |
+| SpawnBlockRadiusMeters | int | Número positivo | Raio em metros que será bloqueado ao redor de um corpo de jogador. |
+| SpawnBlockDurationMinutes | int | Número positivo | Tempo em minutos que o bloqueio ficará ativo. |
+| EnableMapSpawn | int | 0 ou 1 | Habilita a seleção de spawn via mapa (0 = desligado, 1 = ligado). |
+
+## Localizações de Spawn (Locations.json)
+
+```json
+{
+    "Spawns": [
+        {
+            "Name": "Berezino",
+            "Position": "13322.595703 1.682962 10672.855469",
+            "Radius": 500
+        },
+        {
+            "Name": "kamenka",
+            "Position": "2164.798584 5.577894 2084.475830",
+            "Radius": 500
+        }
+    ]
+}
+```
+
+| Campo | Tipo | Exemplo | Descrição |
+|-------|------|---------|-----------|
+| Name | string | "Berezino" | Nome da localização de spawn. |
+| Position | string | "13322.595703 1.682962 10672.855469" | Coordenadas XYZ do spawn (como string, separadas por espaço). |
+| Radius | int | 500 | Raio em metros ao redor da posição em que o spawn é considerado seguro. |
+
+
+# Instalação
+
+* Coloque a pasta do mod no seu servidor.
+
+* Certifique-se de que o mod @CF está ativo.
+
+* Reinicie o servidor.
+
+Os arquivos JSON serão criados automaticamente se não existirem.
+
+Configuração rápida
+
+Para habilitar spawn via mapa:
+
+`"EnableMapSpawn": 1`
+
+
+Para bloquear spawn próximo a corpos:
+
+`"EnableSpawnBlockOnBodies": 1`
+
+
+Ajuste também:
+
+`"SpawnBlockRadiusMeters": 50`
+`"SpawnBlockDurationMinutes": 20`
+
+
+Para adicionar ou alterar pontos de spawn em outros mapas, edite Locations.json.
