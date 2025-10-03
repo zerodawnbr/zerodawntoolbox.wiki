@@ -1,3 +1,5 @@
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
+
 # Spawnar em Qualquer Lugar
 
 [![DayZ](https://img.shields.io/badge/Game-DayZ-red)](https://www.dayz.com/)
@@ -181,3 +183,5 @@ Ajuste também:
 
 
 Para adicionar ou alterar pontos de spawn em outros mapas, edite Locations.json.
+
+<br><br><p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
