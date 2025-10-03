@@ -11,12 +11,6 @@ ZeroDawnBR Map Spawn é um mod para **DayZ** que permite aos jogadores escolher 
 
 ---
 
-## 🎞️ Demonstração
-
-[![RpcbxZuZk_s](https://img.youtube.com/vi/RpcbxZuZk_s/0.jpg)](https://youtu.be/RpcbxZuZk_s)
-
----
-
 ## Funcionalidades
 
 - Seleção de spawn via **mapa interativo**.
@@ -51,7 +45,7 @@ O mod suporta os seguintes idiomas:
 
 ## Visualização do Menu de Spawn
 
-![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menuspawn.png)
+![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/20251003204615_1.jpg)
 
 > O jogador pode clicar em qualquer ponto de spawn no mapa para selecioná-lo.
 
