@@ -1,6 +1,6 @@
 <p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
 
-# Spawnar em Qualquer Lugar
+# Menu de Spawn
 
 [![DayZ](https://img.shields.io/badge/Game-DayZ-red)](https://www.dayz.com/)
 
