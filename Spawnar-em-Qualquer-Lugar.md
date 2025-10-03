@@ -9,6 +9,12 @@ ZeroDawnBR Map Spawn é um mod para **DayZ** que permite aos jogadores escolher 
 
 ---
 
+## 🎞️ Demonstração
+
+[![RpcbxZuZk_s](https://img.youtube.com/vi/RpcbxZuZk_s/0.jpg)](https://youtu.be/RpcbxZuZk_s)
+
+---
+
 ## Funcionalidades
 
 - Seleção de spawn via **mapa interativo**.
@@ -43,7 +49,7 @@ O mod suporta os seguintes idiomas:
 
 ## Visualização do Menu de Spawn
 
-![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/20251002210909_1.jpg)
+![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menuspawn.png)
 
 > O jogador pode clicar em qualquer ponto de spawn no mapa para selecioná-lo.
 
@@ -70,7 +76,8 @@ Exemplo:
     "EnableSpawnBlockOnBodies": 0,
     "SpawnBlockRadiusMeters": 50,
     "SpawnBlockDurationMinutes": 20,
-    "EnableMapSpawn": 1
+    "EnableMapSpawn": 1,
+    "EnableLogSpawn": 1
 }
 ```
 | Campo | Tipo | Valores | Descrição |
@@ -81,6 +88,7 @@ Exemplo:
 | SpawnBlockRadiusMeters | int | Número positivo | Raio em metros que será bloqueado ao redor de um corpo de jogador. |
 | SpawnBlockDurationMinutes | int | Número positivo | Tempo em minutos que o bloqueio ficará ativo. |
 | EnableMapSpawn | int | 0 ou 1 | Habilita a seleção de spawn via mapa (0 = desligado, 1 = ligado). |
+| EnableLogSpawn | int | 0 ou 1 | Habilita a gravação de log de conexão de jogadores (0 = desligado, 1 = ligado). |
 
 ## Localizações de Spawn (Locations.json)
 
@@ -107,6 +115,39 @@ Exemplo:
 | Position | string | "13322.595703 1.682962 10672.855469" | Coordenadas XYZ do spawn (como string, separadas por espaço). |
 | Radius | int | 500 | Raio em metros ao redor da posição em que o spawn é considerado seguro. |
 
+## Log de Spawn (`/Logs/data_atual.json`)
+
+```json
+{
+    "76561198800000000": [
+        {
+            "BohemiaID": "uTSOyJPPea4tYly8LAXd92npXVXXXXXXXXXXXXXXXXXX",
+            "Player": "SURVIVOR1",
+            "Action": "Connected",
+            "CurrentDateTimeUTC": "2025-10-3 13:43:54",
+            "Position": "<3847.000000, 554.688843, 1893.000000>"
+        }
+    ],
+    "76561198800000001": [
+        {
+            "BohemiaID": "uTSOyJPPea4tYly8LAXd92npXVXXXWWWWWWWWWWWWWW",
+            "Player": "SURVIVOR2",
+            "Action": "Connected",
+            "CurrentDateTimeUTC": "2025-10-3 14:31:40",
+            "Position": "<847.100000, 54.43, 189.100000>"
+        }
+    ]	
+}
+```
+
+| Atributo | Descrição |
+|-------|------|
+| BohemiaID| Identificação do jogador |
+| Player| Nome do Jogador |
+| Action| Ação realizada |
+| CurrentDateTimeUTC| Data e Hora de conexão |
+| Position| Coordenadas do jogador no mapa |
+
 
 # Instalação
 
@@ -118,12 +159,15 @@ Exemplo:
 
 Os arquivos JSON serão criados automaticamente se não existirem.
 
-Configuração rápida
+## Configuração rápida
 
 Para habilitar spawn via mapa:
 
 `"EnableMapSpawn": 1`
 
+Para habilitar logs de spawn:
+
+`"EnableLogSpawn": 1`
 
 Para bloquear spawn próximo a corpos:
 
