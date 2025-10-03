@@ -26,15 +26,6 @@ Com este mod, todas as mensagens do chat e eventos importantes são enviados em 
 - Registro de bases criadas pelos jogadores  
 - Notificações de reinício do servidor  
 
-### Recursos In-Game
-- Bússola (`H`)  
-- Controle de som (`N`)  
-- Mensagem de peso (`I`)  
-- Exibição do período do dia + horário (`T`)  
-- Kit de boas-vindas aprimorado  
-- Spawn de NPCs  
-- Bloqueio de veículos com senha
-
 ### Configuração
 - Arquivo JSON totalmente configurável  
 - Definição de canal, formatação das mensagens e dados coletados  
@@ -57,12 +48,13 @@ Com este mod, todas as mensagens do chat e eventos importantes são enviados em 
 | Chat no Discord                  | ✅      |
 | Registro de conexões no Discord  | ✅      |
 | Registro de bases no Discord (cria bandeira automaticamente)     | ✅      |
-| Mensagem de reinício             | ✅      |
+| Mensagem de reinício com desconexão de jogadores             | ✅      |
 | Spawnar NPC                      | ✅      |
-| Kit Boas-Vindas                  | ✅      |
+| Kit Boas-Vindas (2 modelos)      | ✅      |
 | Mensagem de peso (I)             | ✅      |
 | Exibição do período do dia (T)   | ✅      |
 | Bloqueio de veículos com senha   | ✅      |
+| Menu de Spawn de Jogadores       | ✅      |
 
 
 ## Os MODs podem ser distribuidos separadamente
