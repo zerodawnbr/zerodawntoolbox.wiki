@@ -6,7 +6,7 @@ Este recurso permite que o servidor registre automaticamente quando os jogadores
 
 Isso garante monitoramento em tempo real e histórico detalhado de todas as conexões do servidor.
 
-> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@Community-Online-Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=1564026768)** para funcionar corretamente.
+> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@VPPAdminTools](https://steamcommunity.com/sharedfiles/filedetails/?id=1828439124)** para funcionar corretamente.
 
 
 ---
