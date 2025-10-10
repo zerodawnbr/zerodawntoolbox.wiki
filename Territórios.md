@@ -12,7 +12,7 @@ Sempre que um jogador cria uma base, as informações são:
 
 Isso facilita a **moderação** e o **monitoramento** de onde os jogadores estão estabelecendo suas construções.
 
-> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@Community-Online-Tools](https://steamcommunity.com/sharedfiles/filedetails/?id=1564026768)** para funcionar corretamente.
+> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@VPPAdminTools](https://steamcommunity.com/sharedfiles/filedetails/?id=1828439124)** para funcionar corretamente.
 
 ---
 
