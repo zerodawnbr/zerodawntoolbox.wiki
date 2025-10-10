@@ -15,6 +15,7 @@ O **[Kit de Boas-Vindas](https://github.com/zerodawnbr/zerodawntoolbox/wiki/Kit-
 ## 🎞️ Demonstração
 
 [![07kWxbOZLuo](https://img.youtube.com/vi/07kWxbOZLuo/0.jpg)](https://youtu.be/07kWxbOZLuo)
+[![4zGGTiXaM3o](https://img.youtube.com/vi/4zGGTiXaM3o/0.jpg)](https://youtu.be/4zGGTiXaM3o)
 
 ---
 
@@ -50,6 +51,18 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 - **Kit específicos**  
   Usando o steamID do jogador, você pode definir kits especificos para eles.
 
+- **Veículos**  
+  Permite spawnar veículos completos e com itens anexados a ele.
+
+- **Atualização do kit online**  
+  Pode atualizar o arquivo de configuração online.
+
+- **Receber kit via chat ou ao conectar**  
+  É possível receber os kit via chat ou ao se conectar. 
+  Com o atributo `enableEarlyDelivery = 1`, o jogador receberá o kit ao se conectar, se estiver 0, deverá solicitar via chat
+  Com o atributo `spawnDelay`, você define o tempo em segundo para o jogador receber o kit, isso é importante quando fizer entrega de veiculos. Ele funciona em conjunto com `enableEarlyDelivery = 1`
+
+
 ## 💡 Importante
   Para alguns servidores, o uso da barra (\\) no atributo ***kits*** para definir as palavras chaves não funciona, você pode usar outro caractere como **!** ou **-**, ou até mesmo deixar apenas a palavra. Mas cuidado com a palavra que usar para não atrapalhar as mensagens do chat.
 
@@ -58,19 +71,124 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 ## Arquivo json
 ```json
 {
-    "versao": "1.0.0",
+    "version": "1.0.0",
     "info": "The Welcome Kit is a feature that delivers starter items to the player when they first join the server.",
-    "spawnInventory": 0,
-    "message1": "Entrega de kit.",
-    "message2": "O seu kit foi entregue.",
-    "message3": "Você já recebeu o seu kit!",
-    "NotificationInChat": 1,
+    "message1": "Você acabou de receber um kit de boas vindas. Aproveite!",
+    "message2": "Você já recebeu o seu kit de boas vindas.",
+    "admins": ["0000000000000000"],
     "kits": {
-        "\\kitexemplo1": {
+        "\\kitsaude": {
+            "container": "FirstAidKit",
+            "spawnInventory": 0,
+            "notificationInChat": 1,
+            "notification": 1,
+            "isVehicle": 0,
+            "enableEarlyDelivery": 1,
+            "spawnDelay": 0,
+            "items": [
+                {
+                    "classType": "BandageDressing",
+                    "quantityMax": 2,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                }
+            ],
+            "steamID": []
+        },
+        "\\kitcomida": {
             "container": "WoodenCrate",
+            "spawnInventory": 0,
+            "notificationInChat": 1,
+            "notification": 1,
+            "isVehicle": 0,
+            "enableEarlyDelivery": 1,
+            "spawnDelay": 0,
             "items": [
                 {
                     "classType": "Apple",
+                    "quantityMax": 2,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                }
+            ],
+            "steamID": []
+        },
+        "\\kitVeiculo": {
+            "container": "OffroadHatchback",
+            "spawnInventory": 0,
+            "notificationInChat": 1,
+            "notification": 1,
+            "isVehicle": 1,
+            "enableEarlyDelivery": 0,
+            "spawnDelay": 0,
+            "items": [
+                {
+                    "classType": "SparkPlug",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                },
+                {
+                    "classType": "CarBattery",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                },
+                {
+                    "classType": "CarRadiator",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                },
+                {
+                    "classType": "HeadlightH7",
+                    "quantityMax": 2,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                },
+                {
+                    "classType": "HatchbackDoors_CoDriver",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                },
+                {
+                    "classType": "HatchbackDoors_Driver",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                },
+                {
+                    "classType": "HatchbackHood",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                },
+                {
+                    "classType": "HatchbackTrunk",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                },
+                {
+                    "classType": "HatchbackWheel",
+                    "quantityMax": 5,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                },
+                {
+                    "classType": "CanisterGasoline",
                     "quantityMax": 1,
                     "health": 1.0,
                     "chance": 1.0,
@@ -78,23 +196,12 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 }
             ],
             "steamID": [
-                    "00000000000000000000",
-                    "00000000000000000001"
+                    "76561198000000001",
+                    "76561198000000002",
+                    "76561198000000003",
+                    "76561198000000004",
+                    "76561198000000005"
             ]
-        },
-        {
-        "\\kitexemplo2": {
-            "container": "SeaChest",
-            "items": [
-                {
-                    "classType": "Plum",
-                    "quantityMax": 2,
-                    "health": 1.0,
-                    "chance": 0.5,
-                    "attachments": []
-                }
-            ],
-            "steamID": []
         }
     }
 }
@@ -105,6 +212,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 - Ajuda novos jogadores a começarem equipados.  
 - Entrega kits básicos para todos.  
 - Permite distribuir varios kits para o mesmo jogador.
+- Permite entregar veículos completos (validado com veículos Vanilla)
 - Distribui apenas um vez o kit, evitando assim que o jogador receba o mesmo kit várias vezes.
 - 100% configurável pelo `Config.json`.  
 
@@ -118,11 +226,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 |-----------------------|-------------------------------------------------------------------------------------------|-------------------------|
 | `version`             | Versão do sistema de Welcome Kit.                                                         | `"1.0.1"`              |
 | `info`                | Texto informativo/descritivo do sistema.                                                   | `"This file defines which items the player will receive..."` |
-| `message1`            | Mensagem exibida ao jogador ao receber o kit.                                              | `"Você está recebendo o seu kit"` |
-| `message1`            | Mensagem exibida ao jogador ao receber o kit.                                              | `"O kit foi entregue"` |
-| `message1`            | Mensagem exibida ao jogador ao receber o kit.                                              | `"Você já recebeu o seu pacote. Você só pode solicitar uma vez por temporada."` |
-| `spawnInventory`      | Define onde os itens serão spawnados: <br> `1` = no inventário do jogador <br> `0` = fora, em um container. | `0` |
-| `NotificationInChat`  | Notificação no chat do jogo: <br> `1` = exibe <br> `0` = oculta. | `0` |
+| `admins`            | steamId dos administradores, desta forma, pode-se atualizar o kit online | `["000000000000000000000"]` |
 
 ---
 
@@ -134,6 +238,14 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 | `container`  | Define o contêiner usado para entregar os itens. Pode ser caixa, barril, baú, etc.              | `"WoodenCrate"`         |
 | `items`      | itens que serão entregues             | `[ ]`     |
 | `steamID`    | Steam ID de jogadores que receberão, caso esteja em branco, liberado para todos.             | `[ ]`     |
+| `spawnInventory`| Permite spawnar o container no chão ou no jogador. Fique atento com o tamanho do container, pois não pode caber no slot do jogador | `0 = no chão` `1 = no jogador`|
+| `message1`     | Mensagem personalizada para mostrar ao jogador que ele recebeu o kit | `Você acabou de receber um kit de boas vindas. Aproveite!`|
+| `message2`     | Mensagem personalizada para mostrar ao jogador que ele JÁ recebeu o kit | `Você já recebeu o seu kit de boas vindas.` |
+| `NotificationInChat`| Notifica o jogador pelo chat do jogo | `0 = não notifica` `1 = sim notifica` |
+| `Notification`| Notifica o jogador em uma mensagem no topo da tela | `0 = não notifica` `1 = sim notifica` |
+| `isVehicle`| Sinalizar se o container é um véiculo | `0 = não` `1 = sim` |
+| `enableEarlyDelivery`| Se habilitado, o jogador recebe o kit segundos após entrar no servidor sem precisar digitar no chat | `0 = desabilitado` `1 = habilitado` |
+| `spawnDelay`| tempo em segundos para spawnar o container quando enableEarlyDelivery estiver habilitado | `10000` = 10 segundos |
 
 ## Estrutura dos `itens`
 
@@ -175,7 +287,8 @@ Esse arquivo registra **quem já recebeu o kit** e os kits que foram entregues, 
             "\\kitsaude",
             "\\kitcomida",
             "\\kitarmas",
-            "\\kitbase"
+            "\\kitbase",
+            "\\kitVeiculo"
         ]
     },
     "76561198000000002": {
