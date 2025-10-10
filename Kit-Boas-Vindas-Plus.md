@@ -6,7 +6,7 @@ O **Kit de Boas-Vindas Plus** é uma versão aprimorada do kit já existente. El
 
 Assim como o kit original, ele concede itens iniciais ao jogador na sua primeira entrada no servidor, ajudando a tornar o começo da jornada mais fácil e divertido. A diferença é que esta versão traz novas funcionalidades: você pode enviar kits para todos os jogadores de uma vez ou definir grupos específicos que receberão determinados kits.
 
-Para utilizá-lo é necessário ter o **MOD @CF e @Community-Online-Tools** instalado para funcionar.
+Para utilizá-lo é necessário ter os **MOD @CF e @Community-Online-Tools** instalado para funcionar.
 
 O **[Kit de Boas-Vindas](https://github.com/zerodawnbr/zerodawntoolbox/wiki/Kit-Boas-Vindas)** e o **Kit de Boas-Vindas Plus** possuem objetivos semelhantes, mas cada um tem características próprias.
 
