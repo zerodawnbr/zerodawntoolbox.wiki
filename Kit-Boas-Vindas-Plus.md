@@ -229,6 +229,8 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 |-----------------------|-------------------------------------------------------------------------------------------|-------------------------|
 | `version`             | Versão do sistema de Welcome Kit.                                                         | `"1.0.1"`              |
 | `info`                | Texto informativo/descritivo do sistema.                                                   | `"This file defines which items the player will receive..."` |
+| `message1`     | Mensagem personalizada para mostrar ao jogador que ele recebeu o kit | `Você acabou de receber um kit de boas vindas. Aproveite!`|
+| `message2`     | Mensagem personalizada para mostrar ao jogador que ele JÁ recebeu o kit | `Você já recebeu o seu kit de boas vindas.` |
 | `admins`            | steamId dos administradores, desta forma, pode-se atualizar o kit online | `["000000000000000000000"]` |
 
 ---
@@ -242,8 +244,6 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 | `items`      | itens que serão entregues             | `[ ]`     |
 | `steamID`    | Steam ID de jogadores que receberão, caso esteja em branco, liberado para todos.             | `[ ]`     |
 | `spawnInventory`| Permite spawnar o container no chão ou no jogador. Fique atento com o tamanho do container, pois não pode caber no slot do jogador | `0 = no chão` `1 = no jogador`|
-| `message1`     | Mensagem personalizada para mostrar ao jogador que ele recebeu o kit | `Você acabou de receber um kit de boas vindas. Aproveite!`|
-| `message2`     | Mensagem personalizada para mostrar ao jogador que ele JÁ recebeu o kit | `Você já recebeu o seu kit de boas vindas.` |
 | `NotificationInChat`| Notifica o jogador pelo chat do jogo | `0 = não notifica` `1 = sim notifica` |
 | `Notification`| Notifica o jogador em uma mensagem no topo da tela | `0 = não notifica` `1 = sim notifica` |
 | `isVehicle`| Sinalizar se o container é um véiculo | `0 = não` `1 = sim` |
