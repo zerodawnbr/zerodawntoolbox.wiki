@@ -92,6 +92,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "BandageDressing",
                     "quantityMax": 2,
+                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -111,6 +112,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "Apple",
                     "quantityMax": 2,
+                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -126,10 +128,11 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
             "isVehicle": 1,
             "enableEarlyDelivery": 0,
             "spawnDelay": 0,
-            "items": [
+           "items": [
                 {
                     "classType": "SparkPlug",
                     "quantityMax": 1,
+                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -137,6 +140,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "CarBattery",
                     "quantityMax": 1,
+                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -144,6 +148,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "CarRadiator",
                     "quantityMax": 1,
+                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -151,6 +156,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "HeadlightH7",
                     "quantityMax": 2,
+                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -158,6 +164,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "HatchbackDoors_CoDriver",
                     "quantityMax": 1,
+                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -165,6 +172,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "HatchbackDoors_Driver",
                     "quantityMax": 1,
+                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -172,6 +180,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "HatchbackHood",
                     "quantityMax": 1,
+                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -179,6 +188,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "HatchbackTrunk",
                     "quantityMax": 1,
+                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -186,6 +196,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "HatchbackWheel",
                     "quantityMax": 5,
+                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -193,6 +204,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "CanisterGasoline",
                     "quantityMax": 1,
+                    "capacityPercentage": 0.10,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -215,7 +227,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 - Ajuda novos jogadores a começarem equipados.  
 - Entrega kits básicos para todos.  
 - Permite distribuir varios kits para o mesmo jogador.
-- Permite entregar veículos completos (validado com veículos Vanilla)
+- Permite entregar veículos completos (validado com veículos Vanilla, com tanque e radiador cheios)
 - Distribui apenas um vez o kit, evitando assim que o jogador receba o mesmo kit várias vezes.
 - 100% configurável pelo `Config.json`.  
 
@@ -256,6 +268,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 |--------------|---------------------------------------------------------|---------|
 | `classType`  | Nome do item conforme registrado no `types.xml`.        | `"Apple"` |
 | `quantityMax`   | Quantidade do item a ser entregue.                      | `1`       |
+| `capacityPercentage`   | Capacidade do item a ser entregue. 1 = 100%, 0.7 = 70%, etc...                     | `1.0`       |
 | `health`   | Saúde do item a ser entregue. 1 = 100%, 0.7 = 70%, etc...                     | `1.0`       |
 | `chance`   | Chance do item a ser entregue. 1 = 100%, 0.7 = 70%, etc...                     | `1.0`       |
 | `attachments`| Permite anexar itens ao item principal.                 | `[ ]`      |
