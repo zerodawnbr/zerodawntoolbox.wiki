@@ -6,7 +6,7 @@ O **Kit de Boas-Vindas** é a versão original do sistema de kits iniciais. Ele 
 
 Este kit funciona de forma simples e direta: cada novo jogador recebe automaticamente seu conjunto inicial de itens ao entrar pela primeira vez. É ideal para quem busca uma configuração rápida, prática e sem muitas opções adicionais.
 
-Para utilizá-lo é necessário ter o MOD @CF instalado.
+Para utilizá-lo é necessário ter os **MODs @CF e @Community-Online-Tools** instalado.
 
 Se você procura mais funcionalidades, como definir quais jogadores podem receber determinados kits ou enviar kits para todos de uma só vez, existe também o Kit de Boas-Vindas Plus, que amplia os recursos do sistema. Confira os detalhes em:
 
