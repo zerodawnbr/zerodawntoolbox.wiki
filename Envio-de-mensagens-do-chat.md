@@ -4,6 +4,7 @@ As mensagens digitadas no chat do servidor DayZ são automaticamente enviadas pa
 Isso permite acompanhar conversas, moderar e ter registro mesmo fora do jogo.  
 
 Para utilizá-lo é necessário ter os **MOD @CF e @Community-Online-Tools** instalado para funcionar.
+
 ---
 
 ## Arquivo de configuração
