@@ -355,3 +355,6 @@ Colocamos as 2 opções, pois em alguns mods que usam chat, pode impedir o uso d
 [Oficina Zero Dawn](https://steamcommunity.com/id/R0dr1g0_DEV/myworkshopfiles/?appid=221100)
 
 ## 📂 Atualizações
+ - 10/10/2025 - Incluído a opção de criar um kit de veículos (testado apenas com veículos Vanilla)
+ - 15/10/2025 - Incluído comando de atualização online dos arquivos de configuração
+ - 17/10/2025 - Para evitar a incompatibilidade com alguns mods, fizemos a tratativa de uso do caracter ! antes da palavra-chave.
