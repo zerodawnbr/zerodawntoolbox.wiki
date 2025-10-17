@@ -335,6 +335,15 @@ Esse arquivo registra **quem já recebeu o kit** e os kits que foram entregues, 
 - Se incluir uma mochila no atributo **container** e definir **spawnInventory** como 1. A mochila será colocada nas costas do jogador (desde que não haja outra).
 - Quando usar mochilas, as armas irão automaticamente para o slot de armas quando houver, se incluir mais uma arma e não tiver slot, será guardado dentro da mochila caso tenha espaço.
 
+## 📜 Comandos para atualização online do arquivo de configuração
+ - Você poderá alterar o arquivo de configuração mesmo com o servidor online e não precisará reinicia-lo para que pegue as novas configurações.
+ - Pode criar novos kits ou alterar os ja existentes
+
+Comandos: `\kitreload`  ou  `!kitreload`
+
+Colocamos as 2 opções, pois em alguns mods que usam chat, pode impedir o uso da barra invertida (\\).
+
+
 ## 📜 Registros de logs
 
 ![alt](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/scriptdayzkitboasvindas.png)
