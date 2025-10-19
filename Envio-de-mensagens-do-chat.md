@@ -3,7 +3,7 @@
 As mensagens digitadas no chat do servidor DayZ são automaticamente enviadas para o **Discord**, em tempo real.  
 Isso permite acompanhar conversas, moderar e ter registro mesmo fora do jogo.  
 
-> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@VPPAdminTools](https://steamcommunity.com/sharedfiles/filedetails/?id=1828439124)** para funcionar corretamente.
+> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@Notications](https://steamcommunity.com/sharedfiles/filedetails/?id=2353998362)** para funcionar corretamente.
 
 
 ---
