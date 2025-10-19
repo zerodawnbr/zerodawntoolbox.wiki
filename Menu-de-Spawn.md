@@ -7,7 +7,7 @@
 
 ZeroDawnBR Map Spawn é um mod para **DayZ** que permite aos jogadores escolher pontos de spawn diretamente no mapa interativo. Ele gera automaticamente locais de spawn para mapas conhecidos (Chernarus, Livonia e Namalsk) e cria a estrutura para outros mapas, permitindo configuração manual.
 
-> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@VPPAdminTools](https://steamcommunity.com/sharedfiles/filedetails/?id=1828439124)** para funcionar corretamente.
+> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036)** para funcionar corretamente.
 
 
 
