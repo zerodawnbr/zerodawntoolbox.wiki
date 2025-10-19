@@ -9,7 +9,7 @@ Com este mod, todas as mensagens do chat e eventos importantes são enviados em 
 
 
 
-> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@VPPAdminTools](https://steamcommunity.com/sharedfiles/filedetails/?id=1828439124)** para funcionar corretamente.
+> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@Notications](https://steamcommunity.com/sharedfiles/filedetails/?id=2353998362)** para funcionar corretamente.
 
 
 
