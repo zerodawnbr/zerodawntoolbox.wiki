@@ -10,6 +10,12 @@ Este MOD implementa um sistema dinâmico de spawn de contêineres de loot (Myste
 
 ---
 
+## 🎞️ Demonstração
+
+[![fwQ_N0LybXU](https://img.youtube.com/vi/fwQ_N0LybXU/0.jpg)](https://youtu.be/fwQ_N0LybXU)
+
+---
+
 ## 🎯 Objetivo e Funcionalidades
 
 O mod foi desenvolvido para criar eventos de loot dinâmicos e temporários, aumentando o engajamento dos jogadores.
@@ -44,8 +50,22 @@ O arquivo é dividido em configurações globais e um mapa de definições de ca
 | `m_info`| `string`| Informação geral sobre o mod. | `"Mystery Box. It can spawn..."`|
 | `m_commands`| `array<string>`| Comandos Admin para **recarregar** a configuração. | `["\\boxreload"]`|
 | `m_commandsClear`| `array<string>`| Comandos Admin para **remover todas** as caixas ativas. | `["!boxclearall"]`|
+| `m_commandsNext`| `array<string>`| Comandos Admin para **remover todas** as caixas ativas. | `["\\boxnext"]`|
 | `m_interval`| `float`| **Intervalo de espera** (em **horas decimais**) entre o desaparecimento de uma caixa e a tentativa de spawn da próxima. Ex: `0.20` horas = 12 minutos. | `0.20`|
 | `m_showMessageStartPlayer`| `int`| Se `1`, notifica jogadores que acabaram de entrar sobre a caixa atualmente ativa. `0` desativa. | `1`|
+
+---
+
+## Comandos de Administrador
+
+Os seguintes comandos podem ser usados no chat do jogo (requer permissão de admin):
+
+* `!boxreload` ou `\boxreload`
+    * Recarrega o arquivo de configuração `ZDBR_MysteryBox.json` sem a necessidade de reiniciar o servidor.
+* `!boxclearall` ou `\boxclearall`
+    * Limpa e remove todas as caixas misteriosas que estão atualmente spawnadas no mapa.
+* `!boxnext` ou `\boxnext`
+    * Força o spawn imediato da próxima caixa misteriosa agendada, ignorando o temporizador `m_interval`.
 
 ---
 
@@ -124,84 +144,125 @@ Atributo `m_position` detalhado:
 
 ```json
 {
-  "m_versao": "1.0.0",
-  "m_info": "Mystery Box. It can spawn at the indicated coordinates and disappears after a while. Use the commands to reload the config.",
-  "m_commands": [
-    "\\boxreload",
-    "!boxreload"
-  ],
-  "m_commandsClear": [
-    "\\boxclearall",
-    "!boxclearall"
-  ],
-  "m_interval": 0.2,
-  "m_showMessageStartPlayer": 1,
-  "m_boxes": {
-    "box1": {
-      "m_container": "ZDBRMysteryBox",
-      "m_message": "Mystery Box: Balota Airfield",
-      "m_notificationInChat": 1,
-      "m_notification": 1,
-      "m_timeToDisappear": 10,
-      "m_locations": [
-        {
-          "m_local": "Airfield Balota",
-          "m_position": [
-            "4887.67, 9.55, 2476.01, 57.0250022"
-          ],
-          "m_items": [
-            {
-              "m_classType": "M4A1",
-              "m_quantityMax": 1,
-              "m_health": 1,
-              "m_chance": 1,
-              "m_capacityMax": 1,
-              "m_attachments": [
-                "Mag_STANAG_60Rnd"
-              ]
+    "m_versao": "1.0.0",
+    "m_info": "Mystery Box. It can spawn at the indicated coordinates and disappears after a while. Use the commands to reload the config.",
+    "m_commands": [
+        "\\boxreload",
+        "!boxreload"
+    ],
+    "m_commandsClear": [
+        "\\boxclearall",
+        "!boxclearall"
+    ],
+    "m_commandsNext": [
+        "\\boxnext",
+        "!boxnext"
+    ],
+    "m_interval": 0.1,
+    "m_showMessageStartPlayer": 1,
+    "m_boxes": {
+        "ZDBRMysteryBox": {
+            "m_container": "ZDBRMysteryBox",
+            "m_message": "Em algum lugar em Elektrozavodsk",
+            "m_notificationInChat": 0,
+            "m_notification": 1,
+            "m_timeToDisappear": 10.0,
+            "m_locations": [
+                {
+                    "m_local": "Elektrozavodsk",
+                    "m_position": [
+                        "10154.2, 7.37846, 1883.78, -102.119"
+                    ],
+                    "m_items": [
+                        {
+                            "m_classType": "Apple",
+                            "m_quantityMax": 1,
+                            "m_health": 1.0,
+                            "m_chance": 1.0,
+                            "m_capacityMax": 1.0,
+                            "m_attachments": [
+                            ]
+                        },
+                        {
+                            "m_classType": "Mosin9130",
+                            "m_quantityMax": 1,
+                            "m_health": 1.0,
+                            "m_chance": 1.0,
+                            "m_capacityMax": 1.0,
+                            "m_attachments": [
+                                "GhillieAtt_Woodland",
+                                "Mag_CLIP762x54_5Rnd",
+                                "ImprovisedSuppressor",
+                                "PUScopeOptic",
+                                "Mosin_Compensator",
+                                "Mosin_Bayonet"
+                            ]
+                        },
+                        {
+                            "m_classType": "NBCBootsYellow",
+                            "m_quantityMax": 1,
+                            "m_health": 1.0,
+                            "m_chance": 1.0,
+                            "m_capacityMax": 1.0,
+                            "m_attachments": [
+                            ]
+                        },
+                        {
+                            "m_classType": "NBCGlovesYellow",
+                            "m_quantityMax": 1,
+                            "m_health": 1.0,
+                            "m_chance": 1.0,
+                            "m_capacityMax": 1.0,
+                            "m_attachments": [
+                            ]
+                        },
+                        {
+                            "m_classType": "NBCHoodYellow",
+                            "m_quantityMax": 1,
+                            "m_health": 1.0,
+                            "m_chance": 1.0,
+                            "m_capacityMax": 1.0,
+                            "m_attachments": [
+                            ]
+                        },
+                        {
+                            "m_classType": "NBCJacketYellow",
+                            "m_quantityMax": 1,
+                            "m_health": 1.0,
+                            "m_chance": 1.0,
+                            "m_capacityMax": 1.0,
+                            "m_attachments": [
+                            ]
+                        },
+                        {
+                            "m_classType": "NBCPantsYellow",
+                            "m_quantityMax": 1,
+                            "m_health": 1.0,
+                            "m_chance": 1.0,
+                            "m_capacityMax": 1.0,
+                            "m_attachments": [
+                            ]
+                        },
+                        {
+                            "m_classType": "AirborneMask",
+                            "m_quantityMax": 1,
+                            "m_health": 1.0,
+                            "m_chance": 1.0,
+                            "m_capacityMax": 1.0,
+                            "m_attachments": [
+                                "GasMask_Filter"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "m_activitySchedule": {
+                "m_weekDay": "1 2 3 4 5 6 7",
+                "m_hourStart": 0.0,
+                "m_hourEnd": 24.0
             }
-          ]
         }
-      ],
-      "m_activitySchedule": {
-        "m_weekDay": "1 2 3 4 5 6 7",
-        "m_hourStart": 0,
-        "m_hourEnd": 24
-      }
-    },
-    "box2": {
-      "m_container": "ZDBRMysteryBox",
-      "m_message": "Mystery Box: VMC Military Base (Weekend Only)",
-      "m_notificationInChat": 1,
-      "m_notification": 1,
-      "m_timeToDisappear": 10,
-      "m_locations": [
-        {
-          "m_local": "VMC Military Base",
-          "m_position": [
-            "4567.8, 317.97, 8361.48, 26.989965"
-          ],
-          "m_items": [
-            {
-              "m_classType": "B95_Black",
-              "m_quantityMax": 1,
-              "m_health": 1,
-              "m_chance": 1,
-              "m_capacityMax": 1,
-              "m_attachments": [
-                "HuntingOptic"
-              ]
-            }
-          ]
-        }
-      ],
-      "m_activitySchedule": {
-        "m_weekDay": "6 7",
-        "m_hourStart": 14,
-        "m_hourEnd": 22
-      }
     }
-  }
 }
 ```
 
