@@ -2,7 +2,7 @@
 
 # Caixa Misteriosa (Mystery Box)
 
-![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/mysterybox.png)
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox9.jpg" alt="Banner Zero Dawn"> </p>
 
 Este MOD implementa um sistema dinâmico de spawn de contêineres de loot (Mystery Boxes) no seu servidor DayZ. As caixas aparecem em locais e horários pré-definidos, contêm loot customizado e desaparecem após um tempo limite, incentivando a ação dos jogadores.
 
