@@ -17,6 +17,9 @@ A ideia é simples: o veículo só pode ser usado por quem conhece a senha, func
 - 🛠️ Opção de **quebrar a senha** com ferramenta configurável.  
 - 👑 **Admins** podem redefinir senhas usando SteamID.  
 - 📝 Sistema de **logs configurável**.  
+- 📝 **Nome do proprietário** do Veículo - Saiba quem é o dono do veículo.  
+
+https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/senhaveiculosnomeproprietarios.png
 
 ---
 
@@ -98,6 +101,8 @@ A ideia é simples: o veículo só pode ser usado por quem conhece a senha, func
 - Sempre que reconectar no servidor → precisa digitar a senha.
 
 - Durante a sessão → pode trancar/destrancar sem redigitar.
+
+- Identificação do veículo com o nome do proprietário
 
 - Outro jogador pode tentar quebrar usando a ferramenta definida no config.json.
 
