@@ -1,6 +1,6 @@
 <p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
 
-![alt](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox6.jpg)
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox6.jpg" alt="Banner Zero Dawn"> </p>
 
 # ⌨️ Ações por Atalhos
 
