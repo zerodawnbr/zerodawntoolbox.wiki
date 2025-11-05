@@ -6,6 +6,8 @@ Este recurso permite que o servidor registre automaticamente quando os jogadores
 
 Este MOD registra inclusive a morte do jogador. Com sistema de KillFeed.
 
+Quando o jogador morre, é exibido uma notificação para todos os jogadores.
+
 Isso garante monitoramento em tempo real e histórico detalhado de todas as conexões do servidor.
 
 > ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@Notications](https://steamcommunity.com/sharedfiles/filedetails/?id=2353998362)** para funcionar corretamente.
