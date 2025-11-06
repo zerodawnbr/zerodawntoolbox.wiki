@@ -1,3 +1,5 @@
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
+
 ## 🧩 Descrição
 
 Este mod permite **restringir o uso de itens do arquivo `types.xml` para grupos específicos de jogadores**.  
@@ -29,6 +31,13 @@ Ideal para servidores RP, PvP com classes ou facções, ou qualquer cenário ond
 ✅ Variável `m_isEnabled` permite ativar/desativar o mod facilmente
 
 ---
+
+## 🎞️ Demonstração
+
+[![SDBXASh61HA](https://img.youtube.com/vi/SDBXASh61HA/0.jpg)](https://youtu.be/SDBXASh61HA)
+
+---
+
 
 ## 🧠 Como Funciona
 
@@ -112,3 +121,6 @@ A mensagem pode ser personalizada por grupo no arquivo de configuração.
         }
     ]
 }
+```
+<br><br>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
