@@ -46,8 +46,7 @@ Exemplo de entrada em JSON gerada ao criar um território:
 | **bohemiaId**  | ID de autenticação único da Bohemia                       | `uTSOyJPPea4tYly8...` |
 | **position**   | Coordenadas da posição no mapa (X, Y, Z)                  | `2002.76, 235.808, 7238.81` |
 | **maplocation**| Link direto para a localização da base em mapa interativo | `https://dayz.xam.nu/livonia#2002.76;7238.81;7` |
-| **distanceTerritory** | Define a distância em metros entre territórios                          | `150` |
-| **messageDistanceTerritory** | Mensagem que o jogador recebe ao construir próximo de um território                          | `Você não pode construir próximo de um território. Limite de 150m.` |
+
 ---
 
 ## 🔍 Ao executar pela primeira vez, será criado uma pasta no profile do servidor 
@@ -115,6 +114,8 @@ Este arquivo de configuração é responsável em registrar os dados do discord 
 | **token**       | Token do bot do Discord responsável pelo envio das mensagens              | `"KqyDqyWeOB2..."` |
 | **ServerName**  | Nome do servidor exibido nas mensagens enviadas                           | `"Registro de Base"` |
 | **enablediscord** | Ativa ou desativa o envio de registros para o Discord (`1` = sim, `0` = não) | `1` |
+| **distanceTerritory** | Define a distância em metros entre territórios                          | `150` |
+| **messageDistanceTerritory** | Mensagem que o jogador recebe ao construir próximo de um território                          | `Você não pode construir próximo de um território. Limite de 150m.` |
 | **flags**       | Lista de bandeiras que podem ser usadas pelos jogadores ao criar territórios | `[ "Flag_APA", "Flag_Altis", ... ]` |
 
 ## 💡 Importante
