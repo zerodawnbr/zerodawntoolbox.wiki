@@ -3,6 +3,8 @@
 
 Este recurso permite registrar automaticamente a **criação de bases/territórios** no servidor.  
 
+Limita a inclusão de território dentro de um raio estabelecido.
+
 **`Este mod cria a bandeira automaticamente.`**
 
 Sempre que um jogador cria uma base, as informações são:
@@ -44,7 +46,8 @@ Exemplo de entrada em JSON gerada ao criar um território:
 | **bohemiaId**  | ID de autenticação único da Bohemia                       | `uTSOyJPPea4tYly8...` |
 | **position**   | Coordenadas da posição no mapa (X, Y, Z)                  | `2002.76, 235.808, 7238.81` |
 | **maplocation**| Link direto para a localização da base em mapa interativo | `https://dayz.xam.nu/livonia#2002.76;7238.81;7` |
-
+| **distanceTerritory** | Define a distância em metros entre territórios                          | `150` |
+| **messageDistanceTerritory** | Mensagem que o jogador recebe ao construir próximo de um território                          | `Você não pode construir próximo de um território. Limite de 150m.` |
 ---
 
 ## 🔍 Ao executar pela primeira vez, será criado uma pasta no profile do servidor 
@@ -62,6 +65,8 @@ Este arquivo de configuração é responsável em registrar os dados do discord 
     "token": "KqyDqyWeOB2l3p5TSGbPZP4hi7YGrs4ugZJUGpVM9fSOTk9OoMlFjSp7GGuLgexI",
     "ServerName": "Registro de Base",
     "enablediscord": 1,
+    "distanceTerritory": 150,
+    "messageDistanceTerritory": "Você não pode construir próximo de um território. Limite de",
     "flags": [
         "Flag_APA",
         "Flag_Altis",
