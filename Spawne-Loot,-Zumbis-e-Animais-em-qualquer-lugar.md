@@ -1,4 +1,6 @@
-# Em desenvolvimento
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
+
+![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/docs/imgs/zerodawntoolbox9.jpg)
 
 ## Documentação dos Arquivos de Configuração JSON
 
@@ -448,3 +450,5 @@ Define grupos de animais e as quantidades de spawn.
     ]
 }
 ```
+<br><br>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
