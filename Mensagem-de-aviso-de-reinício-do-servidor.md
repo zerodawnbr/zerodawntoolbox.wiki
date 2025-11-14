@@ -1,3 +1,5 @@
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
+
 # Mensagens de Reinício do Servidor
 
 Este recurso exibe **mensagens automáticas de aviso de reinício** do servidor em horários configurados.  
@@ -13,25 +15,49 @@ Na **primeira execução** do servidor, é criado o arquivo `config.json` na pas
 ```json
 {
     "config": {
-        "adjustOffsetHour": 0,
-        "version": "1.0",
-        "info": "ZeroDawnBR Restart Manager - Controls server restart notifications.",
-        "enableMessage": 1
+        "m_adjustOffsetHour": 0,
+        "m_version": "1.0",
+        "m_info": "ZeroDawnBR Restart Manager - Controls server restart notifications.",
+        "m_enableMessage": 1,
+        "m_minutesToEjectBeforeRestart": 1,
+        "m_reloadCommands": [
+            "!restartreload",
+            "\\restartreload"
+        ]
     },
-    "restartTimes": [
-        [0, 0],
-        [4, 0],
-        [8, 0],
-        [12, 0],
-        [16, 0],
-        [23, 59]
+    "m_restartTimes": [
+        [
+            0,
+            0
+        ],
+        [
+            4,
+            0
+        ],
+        [
+            10,
+            10
+        ],
+        [
+            12,
+            0
+        ],
+        [
+            16,
+            0
+        ],
+        [
+            20,
+            0
+        ]
     ],
-    "warningIntervals": [
+    "m_warningIntervals": [
         45,
-        20,
-        15,
-        5,
-        1
+        30,
+        10,
+        8,
+        7,
+        5
     ]
 }
 ```
@@ -45,15 +71,15 @@ Porém, chegando em 1 minuto, o jogador será desconectado do servidor.
 ---
 
 ### Avisos no jogo (exemplo)
-⚠️ [ZeroDawnBR] O servidor será reiniciado em 45 minutos.
+⚠️ O servidor será reiniciado em 45 minutos.
 
-⚠️ [ZeroDawnBR] O servidor será reiniciado em 20 minutos.
+⚠️ O servidor será reiniciado em 20 minutos.
 
-⚠️ [ZeroDawnBR] O servidor será reiniciado em 15 minutos.
+⚠️ O servidor será reiniciado em 15 minutos.
 
-⚠️ [ZeroDawnBR] O servidor será reiniciado em 5 minutos.
+⚠️ O servidor será reiniciado em 5 minutos.
 
-⚠️ [ZeroDawnBR] O servidor será reiniciado em 1 minuto. Você será desconetado!
+⚠️ O servidor será reiniciado em 1 minuto. Você será desconetado!
 
 
 # Explicação dos campos – ScheduleRestart
@@ -66,6 +92,8 @@ Porém, chegando em 1 minuto, o jogador será desconectado do servidor.
 | `version`        | Versão do sistema de reinício.                                            | `"1.0"`      |
 | `info`           | Texto descritivo do gerenciador de reinício.                              | `"ZeroDawnBR Restart Manager - Controls server restart notifications."` |
 | `enableMessage`  | Ativa (1) ou desativa (0) os avisos de reinício para os jogadores.        | `1`          |
+| `m_minutesToEjectBeforeRestart` | Int | Número de minutos **antes** do restart para desconectar (kickar) todos os jogadores. | `1` |
+| `m_reloadCommands` | Array Strings | Comandos de chat (admin) para recarregar esta configuração. | `["!restartreload", "\\restartreload"]` |
 
 ---
 
@@ -82,3 +110,6 @@ Porém, chegando em 1 minuto, o jogador será desconectado do servidor.
 | Campo        | Descrição                                                                 | Exemplo |
 |--------------|---------------------------------------------------------------------------|---------|
 | `minutes[]`  | Lista de intervalos (em minutos) para exibir avisos antes do reinício.     | `[45, 20, 15, 5, 1]` → avisos em 45, 20, 15, 5 e 1 minuto antes do restart. |
+
+<br><br>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
