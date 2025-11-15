@@ -80,6 +80,133 @@ Controla quem pode **ver** e **usar** os objetos ativadores deste grupo.
 
 * **Limpeza de Permissão:** Se a lista `m_steamIDs` de um grupo for alterada para remover o jogador, o sistema cliente/servidor é projetado para limpar a lista de mapas permitidos e remover a ação "TELEPORTAR" para esse grupo, resolvendo problemas de dessincronização após reloads.
 
+## Exemplo do arquivo de configuração
+
+```json
+{
+    "m_version": "1.2",
+    "m_info": "Teleportation system used within the map.",
+    "m_isEnable": 1,
+    "m_reloadCommands": [
+        "\\telereload",
+        "!telereload"
+    ],
+    "Maps": [
+        {
+            "m_mapName": "Grupo 1",
+            "m_maxPlayer": 10,
+            "m_countdown": 30,
+            "m_active": 1,
+            "m_locations": [
+                {
+                    "m_name": "BALOTA",
+                    "m_description": "Velha base aérea costeira, ponto de partida para muitos... e túmulo de outros tantos. Aviões caídos, destroços enferrujados e o cheiro salgado do mar criam uma atmosfera pesada. Balota é o limiar entre a esperança e o desespero.",
+                    "m_position": [
+                        4326.68994140625,
+                        3.059999942779541,
+                        2153.75
+                    ]
+                },
+                {
+                    "m_name": "NOVODIMITROVSK",
+                    "m_description": "A cidade dos gigantes. Prédios imensos, ruas desertas e ecos de uma civilização perdida. Novodimitrovsk é o paraíso para quem busca loot... e o inferno para quem não sabe o que está fazendo. Um labirinto urbano onde a morte ronda a cada esquina.",
+                    "m_position": [
+                        11622.400390625,
+                        58.119998931884769,
+                        14671.900390625
+                    ]
+                }
+            ],
+            "m_Objects": [
+                {
+                    "m_classType": "bldr_TrailMap_Enoch",
+                    "m_position": [
+                        11619.91015625,
+                        59.150001525878909,
+                        14669.8701171875
+                    ],
+                    "Orientation": [
+                        140.3800048828125,
+                        0.0,
+                        0.0
+                    ]
+                },
+                {
+                    "m_classType": "bldr_TrailMap_Enoch",
+                    "m_position": [
+                        4321.259765625,
+                        4.25,
+                        2151.5
+                    ],
+                    "Orientation": [
+                        118.80000305175781,
+                        0.0,
+                        0.0
+                    ]
+                }
+            ],
+            "m_steamIDs": ["76561198868988101"]
+        },
+        {
+            "m_mapName": "Grupo2",
+            "m_maxPlayer": 10,
+            "m_countdown": 30,
+            "m_active": 1,
+            "m_locations": [
+                {
+                    "m_name": "AIRFIELD",
+                    "m_description": "O lendário Airfield, símbolo da guerra e da decadência. O som do vento ecoa pelos hangares vazios e cada sombra parece esconder uma emboscada. Recursos militares valiosos, mas cada passo aqui pode ser o último — só os ousados sobrevivem neste campo amaldiçoado.",
+                    "m_position": [
+                        4943.81982421875,
+                        333.8699951171875,
+                        10409.849609375
+                    ]
+                },
+                {
+                    "m_name": "STOROZH (ILHA DA PRISÃO)",
+                    "m_description": "Antiga fortaleza transformada em prisão, agora isolada do continente. O som das ondas bate nas muralhas frias enquanto histórias de tortura e loucura ecoam nos corredores abandonados. Quem pisa aqui sente o peso do passado... e o olhar dos mortos.",
+                    "m_position": [
+                        2803.449951171875,
+                        29.8799991607666,
+                        1252.22998046875
+                    ]
+                }
+            ],
+            "m_Objects": [
+                {
+                    "m_classType": "bldr_TrailMap_Enoch",
+                    "m_position": [
+                        4942.18017578125,
+                        335.0,
+                        10408.740234375
+                    ],
+                    "Orientation": [
+                        118.80000305175781,
+                        0.0,
+                        0.0
+                    ]
+                },
+                {
+                    "m_classType": "bldr_TrailMap_Enoch",
+                    "m_position": [
+                        2794.85009765625,
+                        30.780000686645509,
+                        1272.3199462890626
+                    ],
+                    "Orientation": [
+                        -46.790000915527347,
+                        0.0,
+                        0.0
+                    ]
+                }
+            ],
+            "m_steamIDs": []
+        }
+    ],
+    "m_messageCountdown": "Aguarde:",
+    "m_messageMaxPlayer": "Máximo de jogadores no mapa"
+}
+```
 
 <br><br>
 <p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
