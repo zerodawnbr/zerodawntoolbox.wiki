@@ -2,9 +2,15 @@
 
 ![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/docs/imgs/zerodawntoolbox10.jpg)
 
-## 1. Visão Geral do Sistema
+# TELEPORTE
+O teleporte é o processo de mover instantaneamente um jogador, objeto ou entidade de uma posição a outra dentro do mapa, sem percorrer fisicamente o espaço entre os pontos.
 
-O ZDBR Teleporter é um sistema modular que permite configurar múltiplos grupos de teleporte independentes no servidor. O acesso a cada grupo é restrito por permissões de SteamID.
+Em jogos como DayZ, ele é usado para transporte rápido, administração de servidores, eventos, ou sistemas de acesso restrito a locais específicos.
+
+## 1. Sistema de Teleporte
+O teleporte é um sistema modular projetado para definir e gerenciar múltiplos grupos de teleporte independentes no servidor.
+
+Cada grupo possui destinos, objetos ativadores e permissões personalizados, permitindo controle granular sobre quem pode se teletransportar e para onde.
 
 **Principais Componentes Lógicos:**
 1.  **Grupos (Maps):** Conjuntos de destinos, objetos ativadores e permissões definidos no `Config.json`.
