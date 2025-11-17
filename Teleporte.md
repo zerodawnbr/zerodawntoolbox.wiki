@@ -51,6 +51,16 @@ Cada objeto na matriz `Maps` representa um grupo de teleporte completo e isolado
 | **m_maxPlayer** | `int` | Limite de jogadores para este grupo. | `10` |
 | **m_countdown** | `int` | Contagem regressiva para uso do teleporte em **minutos**. | `30` |
 | **m_active** | `int` | Ativa/desativa este grupo. `1` para ativo. | `1` |
+| **m_originalIndex** | `int` | Sequencial de grupos criados. Quando o arquivo json é criado, inicia com -1, mas deve ser alterado e inicializado com 0. Se tiver 5 grupos, inicia em 0,1,2,3,4. | `0` |
+
+---
+
+### 💡 Atenção
+O atributo **m_originalIndex** é importante na criação dos grupos de teleporte, sempre comece com 0. Não mude a ordem e não pule a sequencia.
+
+O sequencial correto é sempre de 0 (**zero**) até $**N-1**$ (onde $**N**$ é o número total de mapas).
+
+Para 10 mapas, os valores devem ser: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.
 
 ---
 
@@ -66,9 +76,9 @@ Define os pontos de spawn que o jogador pode selecionar no menu.
 | **m_description** | Descrição exibida quando o destino é selecionado no menu. |
 | **m_position** | Coordenadas [X, Y, Z] exatas do destino do teleporte. |
 
-### B. `m_Objects` (Objetos Ativadores / NPCs)
+### B. `m_Objects` (Objetos Ativadores)
 
-Define os objetos estáticos ou NPCs que o jogador deve interagir para abrir o menu.
+Define os objetos estáticos que o jogador deve interagir para abrir o menu.
 
 | Chave | Descrição |
 | :--- | :--- |
