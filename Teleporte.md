@@ -7,20 +7,23 @@ O teleporte é o processo de mover instantaneamente um jogador, objeto ou entida
 
 Em jogos como DayZ, ele é usado para transporte rápido, administração de servidores, eventos, ou sistemas de acesso restrito a locais específicos.
 
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/docs/imgs/cartao-teleporte.jpg" alt="Cartão para Teleportar"> </p>
-
 <p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/docs/imgs/menu-teleporte.jpg" alt="Menu"> </p>
-
 
 ## 1. Sistema de Teleporte
 O teleporte é um sistema modular projetado para definir e gerenciar múltiplos grupos de teleporte independentes no servidor.
 
 Cada grupo possui destinos, objetos ativadores e permissões personalizados, permitindo controle granular sobre quem pode se teletransportar e para onde.
 
+Para utilizar o teleporte, o jogador precisará de um cartão de acesso. Uma vez usado, o cartão é destruído e não poderá mais ser utilizado. Então o jogador precisar conseguir outro para continuar viajando pelo mapa usando teleporte.
+
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/docs/imgs/cartao-teleporte.jpg" alt="Cartão para Teleportar"> </p>
+
+
 **Principais Componentes Lógicos:**
 1.  **Grupos (Maps):** Conjuntos de destinos, objetos ativadores e permissões definidos no `Config.json`.
 2.  **Permissão (m_steamIDs):** Filtra quais jogadores podem interagir com os objetos de um grupo.
 3.  **Ação Condicional:** A ação "TELEPORTAR" só aparece se o jogador tiver permissão para o grupo exato ao qual o objeto está vinculado.
+4.  **Apenas uma viagem por cartão:** Só é possível viajar pelo mapa utilizando cartão de viagem, porém, só funciona uma vez por viagem.
 
 ---
 
@@ -215,7 +218,7 @@ Controla quem pode **ver** e **usar** os objetos ativadores deste grupo.
             "m_steamIDs": []
         }
     ],
-    "m_messageCountdown": "Aguarde:",
+    "m_messageCountdown": "Aguarde a próxima viagem em",
     "m_messageMaxPlayer": "Máximo de jogadores no mapa",
     "m_messageNoCard": "Voce precisa de um cartão ZDBRCard em mãos para usar o teleporte."
 }
