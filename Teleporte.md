@@ -36,6 +36,7 @@ O arquivo de configuração principal gerencia as configurações globais e a ma
 | **m_reloadCommands** | `array<string>` | Comandos de chat para recarregar as configurações em tempo real (requer admin). | `["\\telereload", "!telereload"]` |
 | **m_messageCountdown** | `string` | Mensagem exibida ao jogador quando de Contagem regressiva. | `"Aguarde:"` |
 | **m_messageMaxPlayer** | `string` | Mensagem exibida quando o mapa de destino atingiu o limite de jogadores. | `"Máximo de jogadores no mapa"` |
+| **"m_messageNoCard"** | `string` | Mensagem avisando que o jogador precisa do cartão para acionar o teleporte | `"Voce precisa de um cartão ZDBRCard em mãos para usar o teleporte."`|
 
 ### Matriz `Maps` (Grupos de Teleporte)
 
@@ -136,7 +137,7 @@ Controla quem pode **ver** e **usar** os objetos ativadores deste grupo.
                         59.150001525878909,
                         14669.8701171875
                     ],
-                    "Orientation": [
+                    "m_orientation": [
                         140.3800048828125,
                         0.0,
                         0.0
@@ -149,7 +150,7 @@ Controla quem pode **ver** e **usar** os objetos ativadores deste grupo.
                         4.25,
                         2151.5
                     ],
-                    "Orientation": [
+                    "m_orientation": [
                         118.80000305175781,
                         0.0,
                         0.0
@@ -191,7 +192,7 @@ Controla quem pode **ver** e **usar** os objetos ativadores deste grupo.
                         335.0,
                         10408.740234375
                     ],
-                    "Orientation": [
+                    "m_orientation": [
                         118.80000305175781,
                         0.0,
                         0.0
@@ -204,7 +205,7 @@ Controla quem pode **ver** e **usar** os objetos ativadores deste grupo.
                         30.780000686645509,
                         1272.3199462890626
                     ],
-                    "Orientation": [
+                    "m_orientation": [
                         -46.790000915527347,
                         0.0,
                         0.0
@@ -215,7 +216,8 @@ Controla quem pode **ver** e **usar** os objetos ativadores deste grupo.
         }
     ],
     "m_messageCountdown": "Aguarde:",
-    "m_messageMaxPlayer": "Máximo de jogadores no mapa"
+    "m_messageMaxPlayer": "Máximo de jogadores no mapa",
+    "m_messageNoCard": "Voce precisa de um cartão ZDBRCard em mãos para usar o teleporte."
 }
 ```
 
