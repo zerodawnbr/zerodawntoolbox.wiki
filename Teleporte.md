@@ -7,6 +7,11 @@ O teleporte é o processo de mover instantaneamente um jogador, objeto ou entida
 
 Em jogos como DayZ, ele é usado para transporte rápido, administração de servidores, eventos, ou sistemas de acesso restrito a locais específicos.
 
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/docs/imgs/cartao-teleporte.jpg" alt="Cartão para Teleportar"> </p>
+
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/docs/imgs/menu-teleporte.jpg" alt="Menu"> </p>
+
+
 ## 1. Sistema de Teleporte
 O teleporte é um sistema modular projetado para definir e gerenciar múltiplos grupos de teleporte independentes no servidor.
 
@@ -65,7 +70,7 @@ Define os objetos estáticos ou NPCs que o jogador deve interagir para abrir o m
 | :--- | :--- |
 | **m_classType** | Classname do objeto a ser spawnado no mundo (ex: `bldr_TrailMap_Enoch`). |
 | **m_position** | Coordenadas [X, Y, Z] de spawn do objeto ativador. |
-| **Orientation** | Vetor de orientação [Pitch, Yaw, Roll] do objeto. |
+| **m_orientation** | Vetor de orientação [Pitch, Yaw, Roll] do objeto. |
 
 **Lógica de Vinculação:** O servidor associa o índice do grupo na matriz `Maps` (ex: 0 para "Grupo 1", 1 para "Grupo2") à variável `ZeroDawnBRTeleporterID` do objeto no mundo (`BuildingBase.c` e `PlayerBase.c`).
 
