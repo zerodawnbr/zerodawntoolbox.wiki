@@ -59,7 +59,7 @@ Cada objeto na matriz `Maps` representa um grupo de teleporte completo e isolado
 ### 💡 Atenção
 O atributo **m_originalIndex** é importante na criação dos grupos de teleporte, sempre comece com 0. Não mude a ordem e não pule a sequencia.
 
-O sequencial correto é sempre de 0 (**zero**) até $**N-1**$ (onde $**N**$ é o número total de mapas).
+O sequencial correto é sempre de 0 (**zero**) até $N-1$ (onde $N$ é o número total de mapas).
 
 Para 10 mapas, os valores devem ser: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.
 
