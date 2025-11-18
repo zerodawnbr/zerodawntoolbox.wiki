@@ -39,7 +39,7 @@ O arquivo de configuração principal gerencia as configurações globais e a ma
 | **m_reloadCommands** | `array<string>` | Comandos de chat para recarregar as configurações em tempo real (requer admin). | `["\\telereload", "!telereload"]` |
 | **m_messageCountdown** | `string` | Mensagem exibida ao jogador quando de Contagem regressiva. | `"Aguarde:"` |
 | **m_messageMaxPlayer** | `string` | Mensagem exibida quando o mapa de destino atingiu o limite de jogadores. | `"Máximo de jogadores no mapa"` |
-| **"m_messageNoCard"** | `string` | Mensagem avisando que o jogador precisa do cartão para acionar o teleporte | `"Voce precisa de um cartão ZDBRCard em mãos para usar o teleporte."`|
+| **m_messageNoCard** | `string` | Mensagem avisando que o jogador precisa do cartão para acionar o teleporte | `"Voce precisa de um cartão ZDBRCard em mãos para usar o teleporte."`|
 
 ### Matriz `Maps` (Grupos de Teleporte)
 
