@@ -49,6 +49,7 @@ Cada objeto na matriz `Maps` representa um grupo de teleporte completo e isolado
 | :--- | :--- | :--- | :--- |
 | **m_mapName** | `string` | Nome do grupo, exibido no menu de teleporte. | `"Grupo 1"` |
 | **m_maxPlayer** | `int` | Limite de jogadores para este grupo. | `10` |
+| **m_useCard** | `int` | Define se precisa ou não do cartão de teleporte. Se 1 = obrigatório o uso, 0 = Passe livre | `1` |
 | **m_countdown** | `int` | Contagem regressiva para uso do teleporte em **minutos**. | `30` |
 | **m_active** | `int` | Ativa/desativa este grupo. `1` para ativo. | `1` |
 | **m_originalIndex** | `int` | Sequencial de grupos criados. Quando o arquivo json é criado, inicia com -1, mas deve ser alterado e inicializado com 0. Se tiver 5 grupos, inicia em 0,1,2,3,4. | `0` |
