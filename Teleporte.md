@@ -2,6 +2,11 @@
 
 ![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/docs/imgs/zerodawntoolbox10.jpg)
 
+![badge1](https://img.shields.io/badge/DayZ-TELEPORTE-darkred?style=for-the-badge&logo=steam)
+![badge2](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)
+![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
+![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
+
 # TELEPORTE
 O teleporte é o processo de mover instantaneamente um jogador, objeto ou entidade de uma posição a outra dentro do mapa, sem percorrer fisicamente o espaço entre os pontos.
 
