@@ -1,4 +1,12 @@
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
+
 ![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox5.jpg)
+
+![badge1](https://img.shields.io/badge/DayZ-TERRITORY-darkred?style=for-the-badge&logo=steam)
+![badge2](https://img.shields.io/badge/Version-0.9-blue?style=for-the-badge)
+![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
+![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
+
 # 🏠 Registro de Territórios de Usuários
 
 Este recurso permite registrar automaticamente a **criação de bases/territórios** no servidor.  
@@ -122,3 +130,6 @@ Este arquivo de configuração é responsável em registrar os dados do discord 
 - Este mod cria a bandeira automaticamente
 - Ainda não é compatível com o mod @DayZ-Expansion-Bundle quando usa Territory
 - Compatível com o mod @Territory Plus
+
+<br><br>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
