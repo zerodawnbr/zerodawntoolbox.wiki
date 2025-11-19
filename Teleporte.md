@@ -240,5 +240,3 @@ Controla quem pode **ver** e **usar** os objetos ativadores deste grupo.
 }
 ```
 
-<br><br>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
