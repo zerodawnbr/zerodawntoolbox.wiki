@@ -4,6 +4,7 @@
 ![badge2](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)
 ![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
 ![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
+![R$ 50,00](https://img.shields.io/badge/Valor-R$%2050,00-blue?style=for-the-badge&logoColor=white)
 
 ![banner](https://raw.githubusercontent.com/ZeroDawnBR/Assets/main/zerodawnbrtools_banner.svg)
 
