@@ -127,5 +127,3 @@ A mensagem pode ser personalizada por grupo no arquivo de configuração.
     ]
 }
 ```
-<br><br>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
