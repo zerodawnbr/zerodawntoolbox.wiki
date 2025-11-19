@@ -131,5 +131,3 @@ Este arquivo de configuração é responsável em registrar os dados do discord 
 - Ainda não é compatível com o mod @DayZ-Expansion-Bundle quando usa Territory
 - Compatível com o mod @Territory Plus
 
-<br><br>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
