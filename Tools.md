@@ -183,6 +183,7 @@ Recarrega o arquivo de configuração sem precisar reiniciar o servidor.
     "m_commandsGodMode": "!godmode",
     "m_commandsUngodMode": "!ungodmode",
     "m_standardRadius": 100,
+    "m_territorioRadius": 50,
     "m_whiteList": [
         "WaterBottle"
     ]
