@@ -188,5 +188,3 @@ Ajuste também:
 
 
 Para adicionar ou alterar pontos de spawn em outros mapas, edite Locations.json.
-
-<br><br><p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
