@@ -45,5 +45,3 @@ O sistema opera em três passos principais controlados pelo lado do servidor (Se
 * Administradores podem usar o comando de chat configurado (ex: `!zombiereload`).
 * O sistema de configuração garante que o arquivo JSON seja recarregado e, em caso de erro no JSON, um **backup** é criado com data e hora para evitar que a configuração seja perdida.
 
-<br><br>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
