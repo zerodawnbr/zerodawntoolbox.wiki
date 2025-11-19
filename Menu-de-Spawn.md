@@ -1,9 +1,12 @@
 <p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
 
+
+![badge1](https://img.shields.io/badge/DayZ-SPAWN%20MENU%20SELECT-darkred?style=for-the-badge&logo=steam)
+![badge2](https://img.shields.io/badge/Version-1.3-blue?style=for-the-badge)
+![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
+![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
+
 # Menu de Spawn
-
-[![DayZ](https://img.shields.io/badge/Game-DayZ-red)](https://www.dayz.com/)
-
 
 ZeroDawnBR Map Spawn é um mod para **DayZ** que permite aos jogadores escolher pontos de spawn diretamente no mapa interativo. Ele gera automaticamente locais de spawn para mapas conhecidos (Chernarus, Livonia e Namalsk) e cria a estrutura para outros mapas, permitindo configuração manual.
 
