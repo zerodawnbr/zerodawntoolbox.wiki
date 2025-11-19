@@ -53,5 +53,3 @@ Mantendo a configuração correta, o servidor permanece mais leve e com menos ar
 | `deleteToday`   | Se `1`, apaga também os arquivos do dia atual (dependendo de permissões do servidor). | `0`                    |
 | `enable`        | Habilita (`1`) ou desabilita (`0`) a limpeza automática de logs.          | `1`                    |
 
-<br><br>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
