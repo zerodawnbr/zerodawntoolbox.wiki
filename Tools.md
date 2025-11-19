@@ -2,10 +2,10 @@
 
 # Em desenvolvimento
 
-# 🛠️ Admin Tools
+# 🛠️ Tools
 ### *Sistema administrativo modular para servidores DayZ Standalone*
 
-![badge1](https://img.shields.io/badge/DayZ-Admin%20Tools-darkred?style=for-the-badge&logo=steam)
+![badge1](https://img.shields.io/badge/DayZ-TOOLS-darkred?style=for-the-badge&logo=steam)
 ![badge2](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)
 ![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
 ![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
@@ -34,7 +34,7 @@ Como os comandos já vem pré-definidos, altere o arquivo json com o servidor on
 
 ---
 
-Se você alterar o arquivo e o mesmo estiver com erro, será feito uma copia do arquivo anterior e um novo arquivo padrão de configuração será criado.
+⚠️ Se você alterar o arquivo e o mesmo estiver com erro, será feito uma copia do arquivo anterior e um novo arquivo padrão de configuração será criado.
 
 ---
 
@@ -86,7 +86,7 @@ Itens na whitelist também não são removidos.
 `!clear 200`  
 → Limpa apenas dentro de um raio de 200 metros a partir da posição do administrador.
 
-Se o atributo `m_territorioRadius` for definido, tudo que estiver dentro do raio do território do jogador, **não será excluído**. Portanto, tudo que estiver fora do raio do território do jogador, **será excluido**.
+⚠️ Se o atributo `m_territorioRadius` for definido, tudo que estiver dentro do raio do território do jogador, **não será excluído**. Portanto, tudo que estiver fora do raio do território do jogador, **será excluido**.
 
 ---
 
@@ -97,7 +97,7 @@ O comando mata todos os zumbis dentro do raio.
 ### Exemplos explicados:
 
 `!killzombies`  
-→ Usa o raio padrão (`m_standardRadius`), geralmente 100m.
+→ Usa o raio padrão (`m_standardRadius`), usando o raio padrão definido em `m_standardRadius` (ex.: 100 metros).
 
 `!killzombies 100`  
 → Mata todos os zumbis num raio exato de 100m ao redor do admin.
