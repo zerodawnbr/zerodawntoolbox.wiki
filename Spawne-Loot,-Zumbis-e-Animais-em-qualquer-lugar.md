@@ -2,6 +2,11 @@
 
 ![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/docs/imgs/zerodawntoolbox9.jpg)
 
+![badge1](https://img.shields.io/badge/DayZ-SPAWN%20LOOT%20AND%20CREATURES-darkred?style=for-the-badge&logo=steam)
+![badge2](https://img.shields.io/badge/Version-1.1-blue?style=for-the-badge)
+![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
+![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
+
 ## Documentação dos Arquivos de Configuração JSON
 
 Abaixo está a descrição detalhada de cada atributo utilizado nos arquivos de configuração do mod.
