@@ -1,3 +1,5 @@
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
+
 ![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolboxreigistroconexao.jpg)
 
 ![badge1](https://img.shields.io/badge/DayZ-DISCORD%20RECORDING%20KILLFEED-darkred?style=for-the-badge&logo=steam)
