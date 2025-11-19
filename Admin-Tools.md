@@ -54,6 +54,7 @@ Se você alterar o arquivo e o mesmo estiver com erro, será feito uma copia do 
 | m_commandsGodMode | Godmode | `!godmode` |
 | m_commandsUngodMode| UnGodmode | `!ungodmode` |
 | m_standardRadius | Raio padrão | `100` |
+| m_territorioRadius | Raio que será ignorado na exclusão onde existir território de jogador| `50`|
 | m_whiteList | Classes ignoradas no clear | `["WaterBottle"]` |
 
 ---
@@ -86,6 +87,8 @@ Itens na whitelist também não são removidos.
 
 `!clear 200`  
 → Limpa apenas dentro de um raio de 200 metros a partir da posição do administrador.
+
+Se o atributo `m_territorioRadius` for definido, tudo que estiver dentro do raio do território do jogador, **não será excluído**. Portanto, tudo que estiver fora do raio do território do jogador, **será excluido**.
 
 ---
 
