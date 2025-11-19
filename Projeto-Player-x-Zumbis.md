@@ -2,8 +2,8 @@
 
 # Em desenvolvimento
 
-![badge1](https://img.shields.io/badge/DayZ-Admin%20Tools-darkred?style=for-the-badge&logo=steam)
-![badge2](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)
+![badge1](https://img.shields.io/badge/DayZ-PLAYER%20ZOMBIES-darkred?style=for-the-badge&logo=steam)
+![badge2](https://img.shields.io/badge/Version-0.1-blue?style=for-the-badge)
 ![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
 ![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
 
