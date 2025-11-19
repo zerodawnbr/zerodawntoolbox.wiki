@@ -46,11 +46,11 @@ Como os comandos já vem pré-definidos, altere o arquivo json com o servidor on
 | m_description | Descrição do sistema | `"Sistema de administração"` |
 | m_isEnable | Liga/desliga o sistema | `1` |
 | m_commandReload | Comando de reload | `!toolsreload` |
-| m_commandsClear | Teleporte | `!clear` |
-| m_commandsTeleporte | Teleporte | `!tp` |
-| m_commandsAnnounce | Anúncio | `!msg` |
-| m_commandsSpawnitem | Spawn item | `!spawnitem` |
-| m_commandsKillZombies | Mata zumbis | `!killzombies` |
+| m_commandsClear | Limpe loots pelo mapa | `!clear` |
+| m_commandsTeleporte | Teleporte para qualquer lugar ou jogador | `!tp` |
+| m_commandsAnnounce | Envie mensagens para todos os jogadores | `!msg` |
+| m_commandsSpawnitem | Spawn de itens | `!spawnitem` |
+| m_commandsKillZombies | Matar zumbis na área | `!killzombies` |
 | m_standardRadius | Raio padrão | `100` |
 | m_territorioRadius | Raio que será ignorado na exclusão onde existir território de jogador| `50`|
 | m_whiteList | Classes ignoradas no clear | `["WaterBottle"]` |
@@ -136,7 +136,6 @@ O comando envia uma notificação visual para **todos os jogadores** online.
 
 `!msg Servidor reinicia!`  
 → Todos os jogadores recebem uma notificação popup com o texto "Servidor reinicia!".  
-O admin recebe uma confirmação da execução.
 
 ---
 
