@@ -1,5 +1,10 @@
 ![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox2.jpg)
 
+![badge1](https://img.shields.io/badge/DayZ-WELCOME%20KIT%20PLUS-darkred?style=for-the-badge&logo=steam)
+![badge2](https://img.shields.io/badge/Version-1.6-blue?style=for-the-badge)
+![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
+![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
+
 # 🎁 Kit de Boas-Vindas Plus
 
 O **Kit de Boas-Vindas Plus** é uma versão aprimorada do kit já existente. Ele não funciona em conjunto com o kit padrão, mas sim como uma alternativa com recursos adicionais.
