@@ -116,5 +116,3 @@ Porém, chegando em 1 minuto, o jogador será desconectado do servidor.
 |--------------|---------------------------------------------------------------------------|---------|
 | `minutes[]`  | Lista de intervalos (em minutos) para exibir avisos antes do reinício.     | `[45, 20, 15, 5, 1]` → avisos em 45, 20, 15, 5 e 1 minuto antes do restart. |
 
-<br><br>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
