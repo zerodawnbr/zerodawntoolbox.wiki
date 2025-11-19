@@ -1,5 +1,10 @@
 ![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolboxreigistroconexao.jpg)
 
+![badge1](https://img.shields.io/badge/DayZ-DISCORD%20RECORDING%20KILLFEED-darkred?style=for-the-badge&logo=steam)
+![badge2](https://img.shields.io/badge/Version-2.1-blue?style=for-the-badge)
+![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
+![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
+
 # Registros automáticos de entrada e saída de jogadores
 
 Este recurso permite que o servidor registre automaticamente quando os jogadores entram ou saem do jogo, salvando os dados no **profile do servidor** (JSON) e enviando notificações para um canal configurado no **Discord**.
