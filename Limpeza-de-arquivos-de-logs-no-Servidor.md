@@ -1,3 +1,10 @@
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
+
+![badge1](https://img.shields.io/badge/DayZ-SERVER%20FILES%20CLEAR-darkred?style=for-the-badge&logo=steam)
+![badge2](https://img.shields.io/badge/Version-0.2-blue?style=for-the-badge)
+![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
+![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
+
 # 🧹 Limpeza de Arquivos de Logs no Servidor
 
 O mod de **limpeza de logs** permite manter o servidor limpo e organizado, removendo arquivos antigos de forma automática.  
@@ -46,3 +53,5 @@ Mantendo a configuração correta, o servidor permanece mais leve e com menos ar
 | `deleteToday`   | Se `1`, apaga também os arquivos do dia atual (dependendo de permissões do servidor). | `0`                    |
 | `enable`        | Habilita (`1`) ou desabilita (`0`) a limpeza automática de logs.          | `1`                    |
 
+<br><br>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
