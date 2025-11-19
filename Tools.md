@@ -51,8 +51,6 @@ Se você alterar o arquivo e o mesmo estiver com erro, será feito uma copia do 
 | m_commandsAnnounce | Anúncio | `!msg` |
 | m_commandsSpawnitem | Spawn item | `!spawnitem` |
 | m_commandsKillZombies | Mata zumbis | `!killzombies` |
-| m_commandsGodMode | Godmode | `!godmode` |
-| m_commandsUngodMode| UnGodmode | `!ungodmode` |
 | m_standardRadius | Raio padrão | `100` |
 | m_territorioRadius | Raio que será ignorado na exclusão onde existir território de jogador| `50`|
 | m_whiteList | Classes ignoradas no clear | `["WaterBottle"]` |
@@ -154,22 +152,6 @@ Cria itens diretamente no inventário do administrador.
 `!spawnitem Ammo_556x45 30`  
 → Cria 30 unidades do item "Ammo_556x45".  
 Se o classname for inválido, simplesmente nenhum item será criado.
-
----
-
-## 🔱 `!godmode` e `!ungodmode` — Alternar modo invencível
-
-Ativa ou desativa o godmode do administrador que executou o comando.
-
-### Exemplos explicados:
-
-`!godmode`  
-→ Se o godmode estiver desligado, liga.  
-
-`!ungodmode`  
-→ Se estiver ligado, desliga.  
-
-O estado fica armazenado em memória enquanto o servidor está rodando.
 
 ---
 
