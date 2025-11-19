@@ -1,3 +1,5 @@
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
+
 # Envio de mensagens do chat
 
 ![badge1](https://img.shields.io/badge/DayZ-CHAT%20DISCORD-darkred?style=for-the-badge&logo=steam)
@@ -53,5 +55,6 @@ Explicação dos campos
 | **sendDirect** | Envia mensagens diretas para o Discord (`1` = sim, `0` = não)          | `1`          |
 | **sendGlobal** | Envia mensagens globais para o Discord (`1` = sim, `0` = não)          | `1`          |
 
-
+<br><br>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
 
