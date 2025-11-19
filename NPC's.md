@@ -1,4 +1,10 @@
 ![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox3.jpg)
+
+![badge1](https://img.shields.io/badge/DayZ-NPC-darkred?style=for-the-badge&logo=steam)
+![badge2](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)
+![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
+![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
+
 # 🤖 NPC Estáticos
 
 O mod de **NPCs Estáticos** permite criar personagens não-jogadores (NPCs) dentro do servidor.  
