@@ -46,15 +46,14 @@ Se você alterar o arquivo e o mesmo estiver com erro, será feito uma copia do 
 | m_description | Descrição do sistema | `"Sistema de administração"` |
 | m_isEnable | Liga/desliga o sistema | `1` |
 | m_commandReload | Comando de reload | `!toolsreload` |
+| m_commandsClear | Teleporte | `!clear` |
 | m_commandsTeleporte | Teleporte | `!tp` |
-| m_commandsAnnounce | Anúncio | `!announce` |
+| m_commandsAnnounce | Anúncio | `!msg` |
 | m_commandsSpawnitem | Spawn item | `!spawnitem` |
 | m_commandsKillZombies | Mata zumbis | `!killzombies` |
 | m_commandsGodMode | Godmode | `!godmode` |
+| m_commandsUngodMode| UnGodmode | `!ungodmode` |
 | m_standardRadius | Raio padrão | `100` |
-| m_showsCircleRadius | Reservado | `1` |
-| m_hourClear | Limpeza automática | `10` |
-| m_startClear | Ativa limpeza | `1` |
 | m_whiteList | Classes ignoradas no clear | `["WaterBottle"]` |
 
 ---
@@ -87,10 +86,6 @@ Itens na whitelist também não são removidos.
 
 `!clear 200`  
 → Limpa apenas dentro de um raio de 200 metros a partir da posição do administrador.
-
-`!clear500`  
-→ Mesmo que o comando acima, só que sem espaço.  
-O sistema interpreta qualquer número após a palavra "clear".
 
 ---
 
@@ -132,13 +127,13 @@ Ideal para suporte, moderação ou resgates.
 
 ---
 
-## 📢 `!announce` — Mensagem global
+## 📢 `!msg` — Mensagem global
 
 O comando envia uma notificação visual para **todos os jogadores** online.
 
 ### Exemplos explicados:
 
-`!announce Servidor reinicia!`  
+`!msg Servidor reinicia!`  
 → Todos os jogadores recebem uma notificação popup com o texto "Servidor reinicia!".  
 O admin recebe uma confirmação da execução.
 
@@ -159,7 +154,7 @@ Se o classname for inválido, simplesmente nenhum item será criado.
 
 ---
 
-## 🔱 `!godmode` — Alternar modo invencível
+## 🔱 `!godmode` e `!ungodmode` — Alternar modo invencível
 
 Ativa ou desativa o godmode do administrador que executou o comando.
 
@@ -167,7 +162,10 @@ Ativa ou desativa o godmode do administrador que executou o comando.
 
 `!godmode`  
 → Se o godmode estiver desligado, liga.  
+
+`!ungodmode`  
 → Se estiver ligado, desliga.  
+
 O estado fica armazenado em memória enquanto o servidor está rodando.
 
 ---
@@ -188,20 +186,21 @@ Recarrega o arquivo de configuração sem precisar reiniciar o servidor.
 
 ```json
 {
-  "m_version": "1.0",
-  "m_description": "Sistema de administração",
-  "m_isEnable": 1,
-  "m_commandReload": "!toolsreload",
-  "m_commandsTeleporte": "!tp",
-  "m_commandsAnnounce": "!announce",
-  "m_commandsSpawnitem": "!spawnitem",
-  "m_commandsKillZombies": "!killzombies",
-  "m_commandsGodMode": "!godmode",
-  "m_standardRadius": 100,
-  "m_showsCircleRadius": 1,
-  "m_hourClear": 10,
-  "m_startClear": 1,
-  "m_whiteList": ["WaterBottle"]
+    "m_version": "1.0",
+    "m_description": "Ferramentas administrativas ZDBR",
+    "m_isEnable": 1,
+    "m_commandReload": "!toolsreload",
+    "m_commandsClear": "!clear",
+    "m_commandsTeleporte": "!tp",
+    "m_commandsAnnounce": "!msg",
+    "m_commandsSpawnitem": "!spawnitem",
+    "m_commandsKillZombies": "!killzombies",
+    "m_commandsGodMode": "!godmode",
+    "m_commandsUngodMode": "!ungodmode",
+    "m_standardRadius": 100,
+    "m_whiteList": [
+        "WaterBottle"
+    ]
 }
 ```
 
