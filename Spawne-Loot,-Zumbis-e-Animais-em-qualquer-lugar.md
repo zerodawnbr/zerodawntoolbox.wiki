@@ -19,8 +19,8 @@ Controla as configurações globais do mod.
 | Atributo | Tipo | Descrição | Exemplo |
 | :--- | :--- | :--- | :--- |
 | `m_description` | String | Descrição informativa do arquivo. | `"Global settings..."` |
-| `m_enabledZombie` | Int (0/1) | Ativa (`1`) ou desativa (`0`) o sistema de zumbis/animais. | `1` |
-| `m_enabledLoot` | Int (0/1) | Ativa (`1`) ou desativa (`0`) o sistema de loot de contêineres. | `1` |
+| `m_enabledZombie` | Int | Ativa (`1`) ou desativa (`0`) o sistema de zumbis/animais. | `1` |
+| `m_enabledLoot` | Int  | Ativa (`1`) ou desativa (`0`) o sistema de loot de contêineres. | `1` |
 | `m_reloadCommands` | Array Strings | Comandos de chat para recarregar as configs (admin). | `["\\spawnreload", "!spawnreload"]` |
 
 ## Exemplo do arquivo config.json
@@ -46,7 +46,8 @@ Controla o spawn de contêineres e seus itens. O arquivo é uma lista de objetos
 | :--- | :--- | :--- | :--- |
 | `m_container` | String | `ClassName` do contêiner que será spawnado. | `"WoodenCrate"` |
 | `m_local` | String | Nome/descrição da localização (apenas para referência). | `"Default Location Example"` |
-| `m_percentage` | Float (0.0-1.0) | Porcentagem de itens da lista `m_items` que tentarão spawnar. | `0.5` |
+| `m_delaySeconds` | Int | Tempo em segundos que o container será spawnado no mapa | `10` |
+| `m_timeReloadMinutes` | Int | Tempo em minutos que o container será recarregado no mapa | `90` |
 | `m_position` | Array Strings | Lista de coordenadas **(X, Y, Z)** onde os contêineres irão spawnar. | `["2803.46, 29.8872, 1252.24", ...]` |
 | `m_items` | Array Objetos | Lista de itens dentro do contêiner. (Ver `Objeto: m_items` abaixo). | `[ { "m_classType": ... } ]` |
 | `m_activitySchedule` | Objeto | Horários/dias de atividade. (Ver `Objeto: m_activitySchedule` abaixo). | `{ "m_weekDay": ... }` |
@@ -67,8 +68,8 @@ Controla o spawn de zumbis/animais, seus gatilhos e loot. O arquivo é uma lista
 | `m_SpawnDelaySeconds` | Int | Tempo (segundos) entre as verificações de spawn (após o 1º). | `60` |
 | `m_FirstSpawnDelaySeconds`| Int | Tempo (segundos) para o primeiro spawn após player entrar na zona. | `0` |
 | `m_PlayerSafeDistance` | Float | Distância (metros) que um player anula um ponto de spawn. | `10.0` |
-| `m_tombstone` | Int (0/1) | Controla o destino primário do loot: em "lápide" (`1`) ou no corpo/chão (`0`). | `1` |
-| **`m_spawnLootInInfected`** | **Int (0/1)** | **Usado se `m_tombstone = 0`**. Loot vai para o **inventário do zumbi** (`1`) ou é **espalhado no chão** (`0`). | `1` |
+| `m_tombstone` | Int | Controla o destino primário do loot: em "lápide" (`1`) ou no corpo/chão (`0`). | `1` |
+| `m_spawnLootInInfected` | Int | **Usado se `m_tombstone = 0`**. Loot vai para o **inventário do zumbi** (`1`) ou é **espalhado no chão** (`0`). | `1` |
 | `m_PlayerTriggerArea` | Array Objetos | Lista de gatilhos customizados. (Ver `Objeto: m_PlayerTriggerArea` abaixo). | `[]` |
 | `m_SpawnLocation` | Array Strings | Lista de coordenadas **(X, Y, Z)** onde os zumbis/animais **nascem**. | `["2650.24, 6.82784, ...]` |
 | `m_ZombiesToSpawn` | Array Objetos | Grupos de zumbis e seu loot. (Ver `Objeto: m_ZombiesToSpawn` abaixo). | `[ { "m_creatures": ... } ]` |
@@ -97,7 +98,8 @@ Define a chance e quantidade de um item específico ser gerado.
 | Atributo | Tipo | Descrição | Exemplo |
 | :--- | :--- | :--- | :--- |
 | `m_classType` | String | `ClassName` do item. | `"FNX45"` |
-| `m_quantityMax` | Int | Quantidade máxima (aleatório entre 1 e este valor). | `1` |
+| `m_quantityMin` | Int | Quantidade mínimo de itens que será spawnado. | `1` |
+| `m_quantityMax` | Int | Quantidade máxima de itens que será spawnado. | `1` |
 | `m_chance` | Float (0.0-1.0) | Chance individual (0.0 a 1.0) deste item spawnar. | `1.0` |
 | `m_attachments` | Array Strings | Lista de `ClassNames` de attachments para adicionar ao item. | `["Mag_FNX45_15Rnd", ...]` |
 
@@ -135,13 +137,15 @@ Define grupos de animais e as quantidades de spawn.
         {
             "m_container": "WoodenCrate",
             "m_local": "Default Location Example",
-            "m_percentage": 0.5,
+            "m_delaySeconds": 10,
+            "m_timeReloadMinutes": 90,
             "m_position": [
 				"2793.47, 29.6391, 1271.1"
             ],
             "m_items": [
                 {
                     "m_classType": "FNX45",
+                    "m_quantityMin": 1,
                     "m_quantityMax": 1,
                     "m_chance": 1,
                     "m_attachments": [
@@ -152,6 +156,7 @@ Define grupos de animais e as quantidades de spawn.
                 },
                 {
                     "m_classType": "Mag_FNX45_15Rnd",
+                    "m_quantityMin": 1,
                     "m_quantityMax": 3,
                     "m_chance": 0.800000011920929,
                     "m_attachments": [
@@ -167,13 +172,15 @@ Define grupos de animais e as quantidades de spawn.
         {
             "m_container": "Barrel_Red",
             "m_local": "Default Location Example",
-            "m_percentage": 1,
+            "m_delaySeconds": 30,
+            "m_timeReloadMinutes": 60,
             "m_position": [
                 "2787.03, 29.6927, 1273.28"
             ],
             "m_items": [
                 {
                     "m_classType": "BoxCerealCrunchin",
+                    "m_quantityMin": 1,
                     "m_quantityMax": 3,
                     "m_chance": 0.8,
                     "m_attachments": [
@@ -181,6 +188,7 @@ Define grupos de animais e as quantidades de spawn.
                 },
                 {
                     "m_classType": "TacticalBaconCan",
+                    "m_quantityMin": 1,
                     "m_quantityMax": 3,
                     "m_chance": 0.45,
                     "m_attachments": [
@@ -188,6 +196,7 @@ Define grupos de animais e as quantidades de spawn.
                 },
 				{
                     "m_classType": "VitaminBottle",
+                    "m_quantityMin": 1,
                     "m_quantityMax": 1,
                     "m_chance": 1,
                     "m_attachments": [
@@ -195,6 +204,7 @@ Define grupos de animais e as quantidades de spawn.
                 },
                 {
                     "m_classType": "BandageDressing",
+                    "m_quantityMin": 1,
                     "m_quantityMax": 2,
                     "m_chance": 1,
                     "m_attachments": [
