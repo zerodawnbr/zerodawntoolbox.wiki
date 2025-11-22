@@ -284,3 +284,6 @@ Para entender como configurar, veja como o mod toma decisões:
     ]
 }
 ```
+
+<br><br>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
