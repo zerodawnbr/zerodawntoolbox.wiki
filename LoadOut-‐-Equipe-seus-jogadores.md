@@ -67,7 +67,7 @@ Os grupos determinam o que o jogador recebe e o que acontece quando ele morre. O
 | `SteamIDs` | `array` | Lista de SteamIDs (64 bits) dos jogadores que pertencem a este grupo. |
 | `isInventory` | `bool` | **Sistema de Save:**<br>`1`: Salva todo o inventário ao morrer e restaura no respawn (ignora `LoadoutItems` se houver save).<br>`0`: O jogador perde tudo e nasce com o kit padrão do grupo. |
 | `isTombstone` | `bool` | **Modo Lápide:**<br>`1`: Ao morrer, cria uma Lápide e move todo o loot para ela. O corpo é deletado.<br>`0`: Desativado. |
-| `isZombie` | `bool` | **Modo Zumbi:**<br>`1`: Ao morrer (se não for Lápide), cria um Zumbi que veste as roupas do jogador e carrega o loot. O corpo é deletado.<br>`0`: Desativado. |
+| `isZombie` | `bool` | **Modo Zumbi:**<br>`1`: Ao morrer (se não for Lápide), cria um Zumbi que veste as roupas do jogador e carrega o loot. O corpo é deletado.<br>`0`: Desativado. O loot do jogador que será levado para o zumbi será parcial. |
 | `Creatures` | `array` | Lista de classes de Zumbis (ex: `ZmbM_PoliceWomanNormal`) para spawnar caso `isZombie` seja `1`. |
 
 ---
