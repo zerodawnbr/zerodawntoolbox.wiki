@@ -80,65 +80,126 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 ## Arquivo json
 ```json
 {
-    "version": "1.0.0",
+    "versao": "1.0.3",
     "info": "The Welcome Kit is a feature that delivers starter items to the player when they first join the server.",
-    "message1": "Você acabou de receber um kit de boas vindas. Aproveite!",
-    "message2": "Você já recebeu o seu kit de boas vindas.",
-    "admins": ["0000000000000000"],
+    "m_reloadCommands": [
+        "\\kitreload",
+        "!kitreload"
+    ],
     "kits": {
-        "\\kitsaude": {
-            "container": "FirstAidKit",
-            "spawnInventory": 0,
-            "notificationInChat": 1,
-            "notification": 1,
+        "\\kit": {
+            "container": "FurImprovisedBag",
+            "spawnInventory": 1,
+            "message1": "Você recebeu o seu kit boas vindas! Abra e aproveite.",
+            "message2": "Você já recebeu o seu pacote desta temporada.",
+            "NotificationInChat": 1,
+            "Notification": 1,
             "isVehicle": 0,
             "enableEarlyDelivery": 1,
-            "spawnDelay": 0,
+            "spawnDelay": 1,
+            "steamIDs": [],
             "items": [
                 {
-                    "classType": "BandageDressing",
-                    "quantityMax": 2,
-                    "capacityPercentage": 1.0,
+                    "classType": "BBP_Blueprint",
+                    "quantityMax": 1,
                     "health": 1.0,
-                    "chance": 1.0,
+                    "chance": 0.45,
                     "attachments": []
-                }
-            ],
-            "steamID": []
-        },
-        "\\kitcomida": {
-            "container": "WoodenCrate",
-            "spawnInventory": 0,
-            "notificationInChat": 1,
-            "notification": 1,
-            "isVehicle": 0,
-            "enableEarlyDelivery": 1,
-            "spawnDelay": 0,
-            "items": [
+                },
+                {
+                    "classType": "Whetstone",
+                    "quantityMax": 2,
+                    "health": 1.0,
+                    "chance": 0.45,
+                    "attachments": []
+                },
+                {
+                    "classType": "BoneKnife",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 0.45,
+                    "attachments": []
+                },
                 {
                     "classType": "Apple",
                     "quantityMax": 2,
-                    "capacityPercentage": 1.0,
                     "health": 1.0,
-                    "chance": 1.0,
+                    "chance": 0.45,
+                    "attachments": []
+                },
+                {
+                    "classType": "Hacksaw",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 0.45,
+                    "attachments": []
+                },
+                {
+                    "classType": "Rope",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 0.45,
+                    "attachments": []
+                },
+                {
+                    "classType": "Ammo_45ACP",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 0.45,
+                    "attachments": []
+                },
+                {
+                    "classType": "Ammo_357",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 0.45,
+                    "attachments": []
+                },
+                {
+                    "classType": "Ammo_9x19",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 0.45,
+                    "attachments": []
+                },
+                {
+                    "classType": "ImprovisedSuppressor",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 0.45,
+                    "attachments": []
+                },
+                {
+                    "classType": "BandageDressing",
+                    "quantityMax": 2,
+                    "health": 1.0,
+                    "chance": 0.45,
+                    "attachments": []
+                },
+                {
+                    "classType": "CodeLock",
+                    "quantityMax": 1,
+                    "health": 1.0,
+                    "chance": 0.45,
                     "attachments": []
                 }
-            ],
-            "steamID": []
+            ]
         },
-        "\\kitVeiculo": {
+        "\\kitveiculo": {
             "container": "OffroadHatchback",
             "spawnInventory": 0,
-            "notificationInChat": 1,
-            "notification": 1,
+            "message1": "Você recebeu o seu VEICULO COMPLETO!",
+            "message2": "Você já recebeu o seu veículo desta temporada.",
+            "NotificationInChat": 1,
+            "Notification": 1,
             "isVehicle": 1,
             "enableEarlyDelivery": 0,
             "spawnDelay": 0,
-           "items": [
+            "steamIDs": ["0000000000"],
+            "items": [
                 {
                     "classType": "SparkPlug",
                     "quantityMax": 1,
-                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -146,7 +207,6 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "CarBattery",
                     "quantityMax": 1,
-                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -154,7 +214,6 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "CarRadiator",
                     "quantityMax": 1,
-                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -162,15 +221,6 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "HeadlightH7",
                     "quantityMax": 2,
-                    "capacityPercentage": 1.0,
-                    "health": 1.0,
-                    "chance": 1.0,
-                    "attachments": []
-                },
-                {
-                    "classType": "HatchbackDoors_CoDriver",
-                    "quantityMax": 1,
-                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -178,7 +228,13 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "HatchbackDoors_Driver",
                     "quantityMax": 1,
-                    "capacityPercentage": 1.0,
+                    "health": 1.0,
+                    "chance": 1.0,
+                    "attachments": []
+                },
+                {
+                    "classType": "HatchbackDoors_CoDriver",
+                    "quantityMax": 1,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -186,7 +242,6 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "HatchbackHood",
                     "quantityMax": 1,
-                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -194,15 +249,13 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "HatchbackTrunk",
                     "quantityMax": 1,
-                    "capacityPercentage": 1.0,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
                 },
                 {
                     "classType": "HatchbackWheel",
-                    "quantityMax": 5,
-                    "capacityPercentage": 1.0,
+                    "quantityMax": 4,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
@@ -210,18 +263,10 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
                 {
                     "classType": "CanisterGasoline",
                     "quantityMax": 1,
-                    "capacityPercentage": 0.10,
                     "health": 1.0,
                     "chance": 1.0,
                     "attachments": []
                 }
-            ],
-            "steamID": [
-                    "76561198000000001",
-                    "76561198000000002",
-                    "76561198000000003",
-                    "76561198000000004",
-                    "76561198000000005"
             ]
         }
     }
@@ -247,10 +292,7 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 |-----------------------|-------------------------------------------------------------------------------------------|-------------------------|
 | `version`             | Versão do sistema de Welcome Kit.                                                         | `"1.0.1"`              |
 | `info`                | Texto informativo/descritivo do sistema.                                                   | `"This file defines which items the player will receive..."` |
-| `message1`     | Mensagem personalizada para mostrar ao jogador que ele recebeu o kit | `Você acabou de receber um kit de boas vindas. Aproveite!`|
-| `message2`     | Mensagem personalizada para mostrar ao jogador que ele JÁ recebeu o kit | `Você já recebeu o seu kit de boas vindas.` |
-| `admins`            | steamId dos administradores, desta forma, pode-se atualizar o kit online | `["000000000000000000000"]` |
-
+|`m_reloadCommands` | Comando que será chamado para atualização online | `!kitreload`|
 ---
 
 ## Estrutura dos `kits`
@@ -258,15 +300,17 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 | Atributo        | Descrição                                               | Exemplo |
 |--------------|---------------------------------------------------------|---------|
 | `nome do kit`| Você pode definir um nome qualquer para o kit.          | `\kitarmas` <br> `\kitsaude` <br>  etc...         |
-| `container`  | Define o contêiner usado para entregar os itens. Pode ser caixa, barril, baú, etc.              | `"WoodenCrate"`         |
-| `items`      | itens que serão entregues             | `[ ]`     |
-| `steamID`    | Steam ID de jogadores que receberão, caso esteja em branco, liberado para todos.             | `[ ]`     |
 | `spawnInventory`| Permite spawnar o container no chão ou no jogador. Fique atento com o tamanho do container, pois não pode caber no slot do jogador | `0 = no chão` `1 = no jogador`|
+| `container`  | Define o contêiner usado para entregar os itens. Pode ser caixa, barril, baú, etc.              | `"WoodenCrate"`         |
+| `message1`|Mensagem informando ao jogador que ele recebeu o kit|Você recebeu o seu kit boas vindas! Abra e aproveite.|
+| `message2`|Mensagem informando ao jogador que ele ja recebeu o kit|Você já recebeu o seu pacote desta temporada.|
 | `NotificationInChat`| Notifica o jogador pelo chat do jogo | `0 = não notifica` `1 = sim notifica` |
 | `Notification`| Notifica o jogador em uma mensagem no topo da tela | `0 = não notifica` `1 = sim notifica` |
 | `isVehicle`| Sinalizar se o container é um véiculo | `0 = não` `1 = sim` |
 | `enableEarlyDelivery`| Se habilitado, o jogador recebe o kit segundos após entrar no servidor sem precisar digitar no chat | `0 = desabilitado` `1 = habilitado` |
 | `spawnDelay`| tempo em segundos para spawnar o container quando enableEarlyDelivery estiver habilitado | `10000` = 10 segundos |
+| `steamID`    | Steam ID de jogadores que receberão, caso esteja em branco, liberado para todos.             | `[ ]`     |
+| `items`      | itens que serão entregues             | `[ ]`     |
 
 ## Estrutura dos `itens`
 
@@ -274,7 +318,6 @@ Ao iniciar o servidor pela primeira vez, é criado automaticamente o arquivo de 
 |--------------|---------------------------------------------------------|---------|
 | `classType`  | Nome do item conforme registrado no `types.xml`.        | `"Apple"` |
 | `quantityMax`   | Quantidade do item a ser entregue.                      | `1`       |
-| `capacityPercentage`   | Capacidade do item a ser entregue. 1 = 100%, 0.7 = 70%, etc...                     | `1.0`       |
 | `health`   | Saúde do item a ser entregue. 1 = 100%, 0.7 = 70%, etc...                     | `1.0`       |
 | `chance`   | Chance do item a ser entregue. 1 = 100%, 0.7 = 70%, etc...                     | `1.0`       |
 | `attachments`| Permite anexar itens ao item principal.                 | `[ ]`      |
