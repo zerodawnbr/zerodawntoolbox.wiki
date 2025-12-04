@@ -9,7 +9,7 @@
 
 ![banner](https://raw.githubusercontent.com/ZeroDawnBR/Assets/main/zerodawnbrtools_banner.svg)
 
-# ZeroDawnBRPlayerZombie - Sistema de Morte com Zumbi/Tombstone
+# Projeto Player x Zumbis
 
 Este mod é um sistema avançado de tratamento de morte que, após um tempo configurável, transforma o corpo de um jogador morto em um Zumbi controlável pelo servidor ou em um Tombstone (Lápide) contendo seu loot.
 
