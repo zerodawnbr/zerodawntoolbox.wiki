@@ -69,7 +69,6 @@ O mod suporta os seguintes idiomas:
 <p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa1.jpg" alt="Mapa Zero Dawn"> </p>
 <p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa2.jpg" alt="Mapa Zero Dawn"> </p>
 <p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa3.jpg" alt="Mapa Zero Dawn"> </p>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa5.jpg" alt="Mapa Zero Dawn"> </p>
 <p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa4.jpg" alt="Mapa Zero Dawn"> </p>
 
 
