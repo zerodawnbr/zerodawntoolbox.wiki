@@ -66,10 +66,10 @@ O mod suporta os seguintes idiomas:
 ## Com tela de edição online
 
 
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa1.jpg" alt="Mapa Zero Dawn"> </p>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa2.jpg" alt="Mapa Zero Dawn"> </p>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa3.jpg" alt="Mapa Zero Dawn"> </p>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa4.jpg" alt="Mapa Zero Dawn"> </p>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaa1.jpg" alt="Mapa Zero Dawn"> </p>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaa2.jpg" alt="Mapa Zero Dawn"> </p>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaa3.jpg" alt="Mapa Zero Dawn"> </p>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaa4.jpg" alt="Mapa Zero Dawn"> </p>
 
 
 ---
