@@ -63,6 +63,18 @@ O mod suporta os seguintes idiomas:
 
 ---
 
+## Com tela de edição online
+
+
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa1.jpg" alt="Mapa Zero Dawn"> </p>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa2.jpg" alt="Mapa Zero Dawn"> </p>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa3.jpg" alt="Mapa Zero Dawn"> </p>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa5.jpg" alt="Mapa Zero Dawn"> </p>
+<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapa4.jpg" alt="Mapa Zero Dawn"> </p>
+
+
+---
+
 ## Arquivos JSON
 
 O mod cria e utiliza dois arquivos:
@@ -79,39 +91,44 @@ Exemplo:
 
 ```json
 {
-    "version": "1.0",
-    "infor": "Configuration file to determine program startup parameters.",
-    "EnableSpawnBlockOnBodies": 0,
-    "SpawnBlockRadiusMeters": 50,
-    "SpawnBlockDurationMinutes": 20,
-    "EnableMapSpawn": 1,
-    "EnableLogSpawn": 1
+    "m_version": "1.0.1",
+    "m_info": "Configuration file to determine program startup parameters.",
+    "m_EnableSpawnBlockOnBodies": 1,
+    "m_SpawnBlockRadiusMeters": 60,
+    "m_SpawnBlockDurationMinutes": 30,
+    "m_EnableMapSpawn": 1,
+    "m_EnableLogSpawn": 0
 }
 ```
 | Campo | Tipo | Valores | Descrição |
 |-------|------|---------|-----------|
-| version | string | "1.0" | Versão do arquivo de configuração. |
-| infor | string | Texto | Informação descritiva sobre o arquivo. |
-| EnableSpawnBlockOnBodies | int | 0 ou 1 | Habilita bloqueio de spawn próximo a corpos de jogadores (0 = desligado, 1 = ligado). |
-| SpawnBlockRadiusMeters | int | Número positivo | Raio em metros que será bloqueado ao redor de um corpo de jogador. |
-| SpawnBlockDurationMinutes | int | Número positivo | Tempo em minutos que o bloqueio ficará ativo. |
-| EnableMapSpawn | int | 0 ou 1 | Habilita a seleção de spawn via mapa (0 = desligado, 1 = ligado). |
-| EnableLogSpawn | int | 0 ou 1 | Habilita a gravação de log de conexão de jogadores (0 = desligado, 1 = ligado). |
+| m_version | string | "1.0" | Versão do arquivo de configuração. |
+| m_info| string | Texto | Informação descritiva sobre o arquivo. |
+| m_EnableSpawnBlockOnBodies| int | 0 ou 1 | Habilita bloqueio de spawn próximo a corpos de jogadores (0 = desligado, 1 = ligado). |
+| m_SpawnBlockRadiusMeters| int | Número positivo | Raio em metros que será bloqueado ao redor de um corpo de jogador. |
+| m_SpawnBlockDurationMinutes| int | Número positivo | Tempo em minutos que o bloqueio ficará ativo. |
+| m_EnableMapSpawn| int | 0 ou 1 | Habilita a seleção de spawn via mapa (0 = desligado, 1 = ligado). |
+| m_EnableLogSpawn| int | 0 ou 1 | Habilita a gravação de log de conexão de jogadores (0 = desligado, 1 = ligado). |
 
 ## Localizações de Spawn (Locations.json)
 
 ```json
 {
-    "Spawns": [
+    "m_Spawns": [
         {
-            "Name": "Berezino",
-            "Position": "13322.595703 1.682962 10672.855469",
-            "Radius": 500
+            "m_Name": "Balota",
+            "m_Position": "13322.6 1.68296 10672.9",
+            "m_Radius": 100
         },
         {
-            "Name": "kamenka",
-            "Position": "2164.798584 5.577894 2084.475830",
-            "Radius": 500
+            "m_Name": "Berezhki",
+            "m_Position": "15318.209961 2.308398 13844.935547",
+            "m_Radius": 100
+        },
+        {
+            "m_Name": "Berezino",
+            "m_Position": "13322.595703 1.682962 10672.855469",
+            "m_Radius": 100
         }
     ]
 }
@@ -119,9 +136,9 @@ Exemplo:
 
 | Campo | Tipo | Exemplo | Descrição |
 |-------|------|---------|-----------|
-| Name | string | "Berezino" | Nome da localização de spawn. |
-| Position | string | "13322.595703 1.682962 10672.855469" | Coordenadas XYZ do spawn (como string, separadas por espaço). |
-| Radius | int | 500 | Raio em metros ao redor da posição em que o spawn é considerado seguro. |
+| m_Name| string | "Berezino" | Nome da localização de spawn. |
+| m_Position | string | "13322.595703 1.682962 10672.855469" | Coordenadas XYZ do spawn (como string, separadas por espaço). |
+| m_Radius | int | 500 | Raio em metros ao redor da posição em que o spawn é considerado seguro. |
 
 ## Log de Spawn (`/Logs/data_atual.json`)
 
