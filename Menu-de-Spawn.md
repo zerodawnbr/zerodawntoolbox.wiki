@@ -5,7 +5,7 @@
 ![badge2](https://img.shields.io/badge/Version-1.3-blue?style=for-the-badge)
 ![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
 ![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
-![R$ 30,00](https://img.shields.io/badge/Valor-R$%2030,00-blue?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEiIHdpZHRoPSI2MDAiIGhlaWdodD0iNjAwIj48cGF0aCBkPSJNMTI5IDExMWMtNTUgNC05MyA2Ni05MyA3OEwwIDM5OGMtMiA3MCAzNiA5MiA2OSA5MWgxYzc5IDAgODctNTcgMTMwLTEyOGgyMDFjNDMgNzEgNTAgMTI4IDEyOSAxMjhoMWMzMyAxIDcxLTIxIDY5LTkxbC0zNi0yMDljMC0xMi00MC03OC05OC03OGgtMTBjLTYzIDAtOTIgMzUtOTIgNDJIMjM2YzAtNy0yOS00Mi05Mi00MmgtMTV6IiBmaWxsPSIjZmZmIi8+PC9zdmc+&logoColor=white)
+![R$ 50,00](https://img.shields.io/badge/Valor-R$%2050,00-blue?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEiIHdpZHRoPSI2MDAiIGhlaWdodD0iNjAwIj48cGF0aCBkPSJNMTI5IDExMWMtNTUgNC05MyA2Ni05MyA3OEwwIDM5OGMtMiA3MCAzNiA5MiA2OSA5MWgxYzc5IDAgODctNTcgMTMwLTEyOGgyMDFjNDMgNzEgNTAgMTI4IDEyOSAxMjhoMWMzMyAxIDcxLTIxIDY5LTkxbC0zNi0yMDljMC0xMi00MC03OC05OC03OGgtMTBjLTYzIDAtOTIgMzUtOTIgNDJIMjM2YzAtNy0yOS00Mi05Mi00MmgtMTV6IiBmaWxsPSIjZmZmIi8+PC9zdmc+&logoColor=white)
 
 # Menu de Spawn
 
@@ -57,16 +57,21 @@ O mod suporta os seguintes idiomas:
 
 ## Visualização do Menu de Spawn
 
-![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecao1.jpg)
+### Modelo 1
 ![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecao2.jpg)
+
+### Modelo 2
 ![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecao3.jpg)
+
+### Modelo 3
+![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecao1.jpg)
+
 
 > O jogador pode clicar em qualquer ponto de spawn no mapa para selecioná-lo.
 
 ---
 
 ## Com tela de Administração Online
-
 
 ![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecaoadmin1.jpg)
 ![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecaoadmin2.jpg)
@@ -106,6 +111,7 @@ Exemplo:
 | m_version | string | "1.0" | Versão do arquivo de configuração. |
 | m_info| string | Descrição| Informação descritiva sobre o arquivo. |
 | m_Logo| string | Caminho do seu logo | Coloque aqui o caminho completo do seu logo, o arquivo precisa ter 156px x 93px |
+| m_MapTemplate| int| 1,2 ou 3 | Tem 3 modelos, informe apenas 1 para aparecer para o jogador |
 | m_EnableSpawnBlockOnBodies| int | 0 ou 1 | Habilita bloqueio de spawn próximo a corpos de jogadores (0 = desligado, 1 = ligado). |
 | m_SpawnBlockRadiusMeters| int | Número positivo | Raio em metros que será bloqueado ao redor de um corpo de jogador. |
 | m_SpawnBlockDurationMinutes| int | Número positivo | Tempo em minutos que o bloqueio ficará ativo. |
