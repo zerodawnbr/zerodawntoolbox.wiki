@@ -57,20 +57,20 @@ O mod suporta os seguintes idiomas:
 
 ## Visualização do Menu de Spawn
 
-![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/20251003204615_1.jpg)
+![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecao1.jpg)
+![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecao2.jpg)
+![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecao3.jpg)
 
 > O jogador pode clicar em qualquer ponto de spawn no mapa para selecioná-lo.
 
 ---
 
-## Com tela de edição online
+## Com tela de Administração Online
 
 
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaa1.jpg" alt="Mapa Zero Dawn"> </p>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaa2.jpg" alt="Mapa Zero Dawn"> </p>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaa3.jpg" alt="Mapa Zero Dawn"> </p>
-<p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaa4.jpg" alt="Mapa Zero Dawn"> </p>
-
+![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecaoadmin1.jpg)
+![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecaoadmin2.jpg)
+![Exemplo de mapa com spawns](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/menumapaselecaoadmin3.jpg)
 
 ---
 
@@ -92,17 +92,20 @@ Exemplo:
 {
     "m_version": "1.0.1",
     "m_info": "Configuration file to determine program startup parameters.",
-    "m_EnableSpawnBlockOnBodies": 1,
-    "m_SpawnBlockRadiusMeters": 60,
+    "m_Logo": "ZeroDawnBRMapSpawn/gui/seulogo.edds",
+    "m_MapTemplate": 1,
+    "m_EnableSpawnBlockOnBodies": 0,
+    "m_SpawnBlockRadiusMeters": 150,
     "m_SpawnBlockDurationMinutes": 30,
     "m_EnableMapSpawn": 1,
-    "m_EnableLogSpawn": 0
+    "m_EnableLogSpawn": 1
 }
 ```
 | Campo | Tipo | Valores | Descrição |
 |-------|------|---------|-----------|
 | m_version | string | "1.0" | Versão do arquivo de configuração. |
-| m_info| string | Texto | Informação descritiva sobre o arquivo. |
+| m_info| string | Descrição| Informação descritiva sobre o arquivo. |
+| m_Logo| string | Caminho do seu logo | Coloque aqui o caminho completo do seu logo, o arquivo precisa ter 156px x 93px |
 | m_EnableSpawnBlockOnBodies| int | 0 ou 1 | Habilita bloqueio de spawn próximo a corpos de jogadores (0 = desligado, 1 = ligado). |
 | m_SpawnBlockRadiusMeters| int | Número positivo | Raio em metros que será bloqueado ao redor de um corpo de jogador. |
 | m_SpawnBlockDurationMinutes| int | Número positivo | Tempo em minutos que o bloqueio ficará ativo. |
