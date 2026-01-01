@@ -56,10 +56,16 @@ Mensagens serão exibidas no CHAT.
   - Quais comandos são aceitos para recarregar as configurações (`m_reloadCommands`)
   - Lista de grupos (`m_accessGroups`) com suas permissões e restrições
 
-Quando um jogador tenta pegar ou mover um item:
+### Quando um jogador tenta pegar ou mover um item:
 1. O mod verifica se o item está listado no grupo ao qual o jogador pertence.  
 2. Se **sim**, o jogador pode pegar normalmente.  
 3. Se **não**, o item é bloqueado, uma mensagem de aviso é exibida e o item permanece onde está.
+
+### Quando um item torna-se exclusivo e o jogador já o possui:
+1. Se algum item é bloqueado e o jogador que não faz parte da lista estiver com o item exclusivo, o mesmo será ejetado do jogador.
+2. Se o jogador está com algum item exclusivo e expira a licença de uso, o item é jogado no chão e o jogador não poderá pegar mais.
+
+> Itens que estiverem descartados no chão, irão ser excluídos de acordo com a configuração dele no Types.xml
 
 ---
 
@@ -80,6 +86,8 @@ A mensagem pode ser personalizada por grupo no arquivo de configuração.
 | Atributo | Descrição | Valor Padrão / Exemplo |
 |-----------|------------|---------------|
 | `m_isEnabled` | Define se o mod está ativo. <br>**1** = Habilitado / **0** = Desativado. | `1` |
+| `m_showNotificationChat` | Exibe mensagem para o usuário no chat. <br>**1** = Habilitado / **0** = Desativado. | `1` |
+| `m_showNotificationScreen` | Exibe mensagem para o usuário com tela amigável. <br>**1** = Habilitado / **0** = Desativado. | `1` |
 | `m_reloadCommands` | Lista de comandos de chat que permitem ao Admin recarregar o arquivo `config.json` sem reiniciar o servidor. Aceita prefixos como `!`, `\`, `-` ou texto puro. | `["itemreload", "\\itemreload", "!itemreload"]` |
 | `m_checkAllPlayersOnReload` | Define o comportamento ao recarregar a config via chat.<br>**0** = Performance (Aplica regras apenas em novas interações).<br>**1** = Segurança (Varre imediatamente o inventário de **todos** os jogadores online e remove itens expirados/proibidos). | `0` |
 | `m_accessGroups` | Lista (Array) contendo as regras individuais de restrição por jogador e data. | `[...]` |
@@ -105,12 +113,14 @@ Cada objeto dentro da lista `m_accessGroups` representa uma regra vinculada a um
 ```json
 {
     "m_isEnabled": 1,
+    "m_showNotificationChat": 0,
+    "m_showNotificationScreen": 1,
+    "m_checkAllPlayersOnReload": 0,
     "m_reloadCommands": [
         "itemreload",
         "\\itemreload",
         "!itemreload"
     ],
-    "m_checkAllPlayersOnReload": 0,
     "m_accessGroups": [
         {
             "m_steamId": "76561198868988101",
