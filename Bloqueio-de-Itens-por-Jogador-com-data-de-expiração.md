@@ -22,7 +22,7 @@ Mensagens serão exibidas no CHAT.
 
 ---
 
-> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) para funcionar corretamente.
+> ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036)** para funcionar corretamente.
 
 ---
 
