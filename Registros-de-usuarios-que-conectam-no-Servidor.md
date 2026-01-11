@@ -29,6 +29,7 @@ Isso garante monitoramento em tempo real e histórico detalhado de todas as cone
 - **Localização no mapa**  
 - **Horário de entrada e saída**
 
+![alt](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/registroconexao.png)
 ---
 
 ## Arquivo de configuração (`config.json`)
