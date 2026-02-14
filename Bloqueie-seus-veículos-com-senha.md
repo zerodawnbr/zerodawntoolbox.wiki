@@ -15,6 +15,8 @@ Esse mod adiciona um **sistema de senha digital** em veículos **Vanilla** e de 
 
 A ideia é simples: o veículo só pode ser usado por quem conhece a senha, funcionando como um **cadeado digital**.
 
+**Porém, guarde o seu veículo em lugar seguro.** Ele pode ser raidado. Pode ficar aberto caso o servidor reinicie e você ainda não o trancou. A ideia da tranca, é manter protegido enquanto estiver fazendo o seu loot, mas lembre-se sempre de guardar o veículo.
+
 ---
 
 ## 🚀 Funcionalidades
