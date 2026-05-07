@@ -1,6 +1,6 @@
 <p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Banner Zero Dawn"> </p>
 
-![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox5.jpg)
+![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/territorio.jpg)
 
 ![badge1](https://img.shields.io/badge/DayZ-TERRITORY-darkred?style=for-the-badge&logo=steam)
 ![badge2](https://img.shields.io/badge/Version-0.9-blue?style=for-the-badge)
@@ -22,6 +22,43 @@ Sempre que um jogador cria uma base, as informações são:
 - Enviadas automaticamente para o **Discord**
 
 Isso facilita a **moderação** e o **monitoramento** de onde os jogadores estão estabelecendo suas construções.
+
+### Características:
+- Membros
+É possível gerenciar membros do território. Apenas membros podem construir dentro do território
+
+<img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/Captura%20de%20tela%202026-04-19%20143811.png" alt="Zero Dawn">
+<img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/Captura%20de%20tela%202026-04-19%20143758.png" alt="Zero Dawn">
+
+- Gerenciar Membros do Território
+<img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/Captura%20de%20tela%202026-04-22%20232109.png" alt="Zero Dawn">
+
+- Kit Boas Vindas
+  É possível configurar um kit de boas vindas para o jogador que construir a sua base. Ao lado do mastro é disponibilizado um kit personalizado.
+
+- Proteção de Território
+É possível configurar um raio de proteção em volta do mastro da bandeira. Nesta área segura, nem zumbi e nem animais podem se aproximar. 
+É possível configurar quais animais serão excluidos quando se aproximar do território
+
+- Mensagens de notificação para outro jogadores
+Quando outro jogador se aproximar, será exbido uma notificação informando a quem pertence o território
+
+<img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/Captura%20de%20tela%202026-04-24%20130335.png" alt="Zero Dawn">
+<img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/Captura%20de%20tela%202026-04-24%20130347.png" alt="Zero Dawn">
+
+- Controle de objetos
+Você pode controlar quantas tendas e/ou veículos podem estar dentro do território. Em caso de veículos, se o jogador já possui a quantidade de veiculos definido no território e tentar entrar com outro acima do limite, o sistema não permitirá que o veículo entre na base.
+
+<img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/Captura%20de%20tela%202026-04-23%20080356.png" alt="Zero Dawn">
+
+- Jogador sempre seco
+Você pode configurar se os membro do território ficarão sempre secos.
+
+- Admin pode ver todos os territórios
+
+<img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/Captura%20de%20tela%202026-04-23%20080211.png" alt="Zero Dawn">
+
+---
 
 > ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@Notications](https://steamcommunity.com/sharedfiles/filedetails/?id=2353998362)** para funcionar corretamente.
 
@@ -66,15 +103,18 @@ Este arquivo de configuração é responsável em registrar os dados do discord 
 
 ```json
 {
-    "version": "1.1",
+    "version": "1.4",
     "info": "Flags that will be included when creating the territory with the territory kit",
-    "mapSite": "https://dayz.xam.nu/livonia",
-    "idChanel": "1234567890932800000",
-    "token": "KqyDqyWeOB2l3p5TSGbPZP4hi7YGrs4ugZJUGpVM9fSOTk9OoMlFjSp7GGuLgexI",
-    "ServerName": "Registro de Base",
+    "enable": 1,
+    "mapSite": "https://dayz.xam.nu/",
+    "idChannel": "xxxxxxxxxxxxxxxx",
+    "tokenDiscord": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "ServerName": "Registro de novo território",
     "enablediscord": 1,
-    "distanceTerritory": 150,
-    "messageDistanceTerritory": "Você não pode construir próximo de um território. Limite de",
+    "mensagemDistance": "Você não pode construir próximo de outro território, limite de",
+    "maxTerritory": 1,
+    "distanceOtherTerritory": 80,
+    "safeZoneRadius": 35,
     "flags": [
         "Flag_APA",
         "Flag_Altis",
@@ -109,7 +149,28 @@ Este arquivo de configuração é responsável em registrar os dados do discord 
         "Flag_Wolf",
         "Flag_Zagorky",
         "Flag_Zenit"
-    ]
+    ],
+    "protectedAnimals": [
+        "Animal_CanisLupus_Grey",
+        "Animal_CanisLupus_White",
+        "Animal_UrsusArctos"
+    ],
+    "welcomekit": "kit",
+    "KeepPlayerDry": 0,
+    "enableProtectedAnimals": 1,
+    "enableProtectedZombies": 1,
+    "enableProtectedAIs": 1,
+    "protectedZombies": [
+        "ZmbF*",
+        "ZmbM*"
+    ],
+    "maxVehicles": 2,
+    "maxTent": 4,
+    "showNameTerritory": 1,
+	"messageEnteredTerritory": "Você entrou no território de ",
+	"messageEnteringTerritory": "Você está entrando no território de ",
+	"messageLeavingTerritory": "Você está saindo do território de ",
+	"messageLeftTerritory": "Você saiu do território de "
 }
 ```
 ## 📖 Explicação dos campos do `config.json`
