@@ -1,4 +1,4 @@
-![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawntoolbox2.jpg)
+![Banner do Mod](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/zerodawnkitboasvindas.jpg)
 
 
 ![badge1](https://img.shields.io/badge/DayZ-WELCOME%20KIT-darkred?style=for-the-badge&logo=steam)
@@ -13,6 +13,12 @@
 O **Kit de Boas-Vindas** é a versão original do sistema de kits iniciais. Ele foi criado para dar suporte ao jogador logo na sua primeira entrada no servidor, garantindo itens básicos que facilitam o começo da experiência.
 
 Este kit funciona de forma simples e direta: cada novo jogador recebe automaticamente seu conjunto inicial de itens ao entrar pela primeira vez. É ideal para quem busca uma configuração rápida, prática e sem muitas opções adicionais.
+
+### Pode ser acionado via tecla de atalho
+
+Use a tecla I para abrir um painel com os kits disponibilizados.
+
+![alt](https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/kitboasvindas.png)
 
 > ⚠️ Requer os mods **[@CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) e [@Notications](https://steamcommunity.com/sharedfiles/filedetails/?id=2353998362)** para funcionar corretamente.
 
