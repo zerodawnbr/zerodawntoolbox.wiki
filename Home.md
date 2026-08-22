@@ -65,5 +65,5 @@ Com este mod, todas as mensagens do chat e eventos importantes são enviados em 
 Quer usar no seu servidor?  
 Entre em contato pelo **Direct no Discord** ou abra um **ticket**.  
 
-[Visite nosso Discord](https://discord.gg/DNMhmKkZP3)
+[Visite nosso Discord](https://discord.gg/R4eNUDPArW)
 
