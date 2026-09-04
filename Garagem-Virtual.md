@@ -2,6 +2,11 @@
 
 ![Banner](https://raw.githubusercontent.com/zerodawnbr/VirtualGarage/main/images/banner.png)
 
+![badge1](https://img.shields.io/badge/DayZ-VIRTUALGARAGE-darkred?style=for-the-badge&logo=steam)
+![badge2](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)
+![badge3](https://img.shields.io/badge/Status-Stable-brightgreen?style=for-the-badge)
+![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
+
 O **ZDBR Virtual Garage** é um sistema de armazenamento definitivo, inteligente e universal para servidores de DayZ. Ele contorna as limitações de física e herança do motor Enfusion para oferecer suporte total a **carros, caminhões, barcos, helicópteros, aviões, quadriciclos e bicicletas**
 
 Qualquer veículo que herde das classes nativas `CarScript`, `Boat` ou `Helicopter` é automaticamente identificado, rastreado e armazenado pelo sistema.
