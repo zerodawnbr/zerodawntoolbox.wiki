@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zerodawnbr/zerodawntoolbox/main/imgs/banner.jpg" alt="Banner" width="100%">
-</p>
-
 # 🚘 Garagem Virtual
 
 ![Banner](https://raw.githubusercontent.com/zerodawnbr/VirtualGarage/main/images/banner.png)
